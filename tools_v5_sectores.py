@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Crea sectores.html (soluciones por sector) y la enlaza en menú, pie, inicio, sitemap y llms.txt."""
 import re, json, glob, urllib.parse
-from sectores_data import SECTORES
+from sectores_data import SECTORES, ICONS, icon
 
 s = open('web.html', encoding='utf-8').read()
 head, rest = s.split('<main>', 1)
@@ -30,6 +30,7 @@ head = head.replace('</head>', ''.join(f'<script type="application/ld+json">{jso
 head = head.replace('<a href="web.html" class="active" aria-current="page">', '<a href="web.html">')
 foot = foot.replace('<a href="web.html" class="active" aria-current="page">', '<a href="web.html">')
 
+SHORT = {'laboratorios':'Laboratorios','academias':'Academias','gimnasios':'Gimnasios','talleres':'Talleres','restaurantes':'Restaurantes','fisio-estetica':'Fisio y estética','despachos':'Asesorías','alojamientos':'Alojamientos'}
 CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 def panel(x, first):
@@ -40,7 +41,7 @@ def panel(x, first):
     mk = ''.join(f'<li>{m}</li>' for m in x['mkt'])
     return f'''<article class="sx-panel{' on' if first else ''}" id="{x['id']}" role="tabpanel" aria-labelledby="tab-{x['id']}">
   <div class="sx-top">
-    <div><span class="sx-ic" aria-hidden="true">{x['ic']}</span><h2>{x['n']}</h2><p class="sx-h">{x['h']}</p></div>
+    <div><span class="sx-ic">{icon(x['ic'])}</span><h2>{x['n']}</h2><p class="sx-h">{x['h']}</p></div>
     <div class="sx-dolor"><b>Lo que solemos encontrar</b><ul>{dol}</ul></div>
   </div>
   <div class="sx-cols">
@@ -51,16 +52,16 @@ def panel(x, first):
   </div>
 </article>'''
 
-TABS = ''.join(f'<button type="button" class="sx-tab{" on" if i == 0 else ""}" role="tab" id="tab-{x["id"]}" aria-controls="{x["id"]}" aria-selected="{"true" if i == 0 else "false"}"><span aria-hidden="true">{x["ic"]}</span>{x["n"]}</button>' for i, x in enumerate(SECTORES))
+TABS = ''.join(f'<button type="button" class="sx-tab{" on" if i == 0 else ""}" role="tab" id="tab-{x["id"]}" aria-controls="{x["id"]}" aria-selected="{"true" if i == 0 else "false"}">{icon(x["ic"])}<span>{SHORT.get(x["id"], x["n"])}</span></button>' for i, x in enumerate(SECTORES))
 PANELS = '\n'.join(panel(x, i == 0) for i, x in enumerate(SECTORES))
 
-JS = '''<script>(function(){
+JS = '''<script>(function(){var IC='''+json.dumps(ICONS)+''';
 var tabs=[].slice.call(document.querySelectorAll(".sx-tab")),ps=[].slice.call(document.querySelectorAll(".sx-panel"));
 document.documentElement.classList.add("sx-js");
 function show(id,scroll){tabs.forEach(function(t){var on=t.getAttribute("aria-controls")===id;t.classList.toggle("on",on);t.setAttribute("aria-selected",on?"true":"false");if(on){var c=t.parentNode;c.scrollTo?c.scrollTo({left:t.offsetLeft-c.offsetLeft-20,behavior:scroll===false?"auto":"smooth"}):0}});ps.forEach(function(p){p.classList.toggle("on",p.id===id)})}
 tabs.forEach(function(t){t.addEventListener("click",function(){var id=t.getAttribute("aria-controls");show(id);history.replaceState(null,"","#"+id)})});
-var F=[["🦷","Cita confirmada por WhatsApp","Clínica dental · 23:14"],["🏠","Visita agendada para el sábado","Inmobiliaria · 21:40"],["🧪","Indicaciones de ayuno enviadas","Laboratorio · 07:52"],["🔧","Aviso: tu coche ya está listo","Taller · 18:05"],["🍽️","Reserva para 6 a las 21:30","Restaurante · 16:22"],["💪","Sesión de prueba reservada","Gimnasio · 22:08"],["🎓","Alumno colocado en nivel B1","Academia · 20:31"],["📁","Documentación del trimestre completa","Asesoría · 09:12"],["🏨","Instrucciones de llegada en inglés","Alojamiento · 01:47"],["💆","Hueco de las 17:00 recolocado","Fisioterapia · 12:36"],["⭐","Reseña de 5 estrellas pedida","Clínica dental · 19:20"]];
-var fl=document.querySelector(".sx-feed");if(fl){var i=0,rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;function add(){var f=F[i++%F.length],li=document.createElement("li");li.innerHTML='<span class="sx-fi">'+f[0]+'</span><span><b>'+f[1]+'</b><small>'+f[2]+'</small></span><span class="sx-ok">✓</span>';fl.insertBefore(li,fl.firstChild);while(fl.children.length>4)fl.removeChild(fl.lastChild)}for(var k=0;k<4;k++)add();if(!rm)setInterval(add,2200)}
+var F=[["tooth","Cita confirmada por WhatsApp","Clínica dental · 23:14"],["home","Visita agendada para el sábado","Inmobiliaria · 21:40"],["flask","Indicaciones de ayuno enviadas","Laboratorio · 07:52"],["wrench","Aviso: tu coche ya está listo","Taller · 18:05"],["utensils","Reserva para 6 a las 21:30","Restaurante · 16:22"],["dumbbell","Sesión de prueba reservada","Gimnasio · 22:08"],["cap","Alumno colocado en nivel B1","Academia · 20:31"],["briefcase","Documentación del trimestre completa","Asesoría · 09:12"],["bed","Instrucciones de llegada en inglés","Alojamiento · 01:47"],["leaf","Hueco de las 17:00 recolocado","Fisioterapia · 12:36"],["star","Reseña de 5 estrellas pedida","Clínica dental · 19:20"]];
+var fl=document.querySelector(".sx-feed");if(fl){var i=0,rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;function add(){var f=F[i++%F.length],li=document.createElement("li");li.innerHTML='<span class="sx-fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+IC[f[0]]+'</svg></span><span><b>'+f[1]+'</b><small>'+f[2]+'</small></span><span class="sx-ok">✓</span>';fl.insertBefore(li,fl.firstChild);while(fl.children.length>4)fl.removeChild(fl.lastChild)}for(var k=0;k<4;k++)add();if(!rm)setInterval(add,2200)}
 document.querySelectorAll(".sx-stats [data-n]").forEach(function(b){var t=+b.dataset.n,t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);b.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)});
 var h=location.hash.slice(1);if(h&&document.getElementById(h)){show(h,false);var w=document.querySelector(".sx-wrap");if(w)setTimeout(function(){w.scrollIntoView()},60)}
 })();</script>'''
@@ -78,7 +79,7 @@ main = f'''<main>
 </div>
 <section class="sx-sec">
   <div class="wrap sx-wrap">
-    <div class="sx-note"><span class="sx-note-ic" aria-hidden="true">💬</span><p><b>Esto es un punto de partida.</b> En la consultoría gratuita de 15 minutos vemos tu caso a fondo: qué te quita más tiempo, qué programas usas y por dónde merece la pena empezar. Te proponemos solo lo que tenga sentido para ti.</p></div>
+    <div class="sx-note"><span class="sx-note-ic">{icon("chat")}</span><p><b>Esto es un punto de partida.</b> En la consultoría gratuita de 15 minutos vemos tu caso a fondo: qué te quita más tiempo, qué programas usas y por dónde merece la pena empezar. Te proponemos solo lo que tenga sentido para ti.</p></div>
     <div class="sx-tabs" role="tablist" aria-label="Elige tu sector">{TABS}</div>
     {PANELS}
   </div>
