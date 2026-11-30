@@ -64,76 +64,17 @@ footer{padding:24px 0 110px;font-size:13px;color:#6B5F8A;text-align:center}
       <ul class="ticks"><li>Responde en segundos, a cualquier hora</li><li>Agenda citas sin que toques el móvil</li><li>Te avisa cuando hace falta una persona</li><li>Sin permanencia: si no te sirve, lo quitamos</li></ul>
       <div class="trust"><span>Consultoría gratis de 15 min</span><span>Sin permanencia</span><span>Equipo en Granada</span><span>Te llamamos hoy</span></div>
     </section>
-    <aside class="card" aria-labelledby="ft">
-      <div id="s1">
-        <div class="step">Paso 1 de 2</div>
-        <h2 id="ft">¿Qué necesitas?</h2>
-        <div class="chips"><button type="button" aria-pressed="false">Una página web</button><button type="button" aria-pressed="false">Chatbot de WhatsApp</button><button type="button" aria-pressed="false">Recepcionista de voz</button><button type="button" aria-pressed="false">Salir en Google (SEO)</button><button type="button" aria-pressed="false">Automatizar tareas</button><button type="button" aria-pressed="false">No lo sé, asesoradme</button></div>
-        <p class="or">o llámanos al <a href="tel:+34620762842"><b>620 76 28 42</b></a></p>
-      </div>
-      <div id="s2" hidden>
-        <div class="step">Paso 2 de 2</div>
-        <h2>¿A qué número te llamamos?</h2>
-        <div class="chosen" id="chosen"></div>
-        <form id="lead" novalidate>
-          <label class="field"><span>Tu nombre</span><input name="nombre" id="fName" autocomplete="name" required></label>
-          <label class="field"><span>Teléfono o WhatsApp</span><input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="6XX XX XX XX" required></label>
-          <input class="hp" name="url_trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="go" id="go" type="submit">Quiero que me llaméis →</button>
-          <p class="err" id="err" hidden></p>
-          <button class="back" id="back" type="button">← Cambiar lo que necesito</button>
-          <p class="legal">Responsable: Daniel Mata Jiménez (Crecemia). Usamos tu nombre y teléfono solo para llamarte por esta consulta. Puedes ejercer tus derechos escribiendo a info@crecemia.es. <a href="privacidad.html">Política de privacidad</a>.</p>
-        </form>
-      </div>
-    </aside>
+    <aside class="card" id="lpTest" data-kind="chatbot" aria-label="Test gratuito para tu negocio"><noscript><h2>Te llamamos gratis</h2><p>Llámanos al <a href="tel:+34620762842"><b>620 76 28 42</b></a> o escríbenos por <a href="https://wa.me/34620762842">WhatsApp</a>.</p></noscript></aside>
   </main>
 </div>
 <section class="logos"><div class="wrap"><p>Negocios que ya trabajan con nosotros</p><div><img loading="lazy" src="logos/bhd-vintage.jpg" alt="Logo de BHD Vintage"><img loading="lazy" src="logos/jj-mayoni.jpg" alt="Logo de Pescados y Mariscos J.J. Mayoni"><img loading="lazy" src="logos/n-digital-law.jpg" alt="Logo de N Digital Law"><img loading="lazy" src="logos/rydalca.jpg" alt="Logo de Rydalca"><img loading="lazy" src="logos/lock-wash.jpg" alt="Logo de Lock & Wash Experience"><img loading="lazy" src="logos/dentalproff.jpg" alt="Logo de DentalProff"><img loading="lazy" src="logos/sba.jpg" alt="Logo de SmartBook AI"></div></div></section>
 <section class="how"><div class="wrap"><h2>Cómo empezamos</h2><div class="steps3">
-  <div><i>1</i><b>Nos dices qué necesitas</b>Dos clics y tu teléfono. Nada más.</div>
-  <div><i>2</i><b>Te llamamos</b>En horario laboral, normalmente en minutos. Son 15 minutos y es gratis.</div>
+  <div><i>1</i><b>Haces el test</b>5 preguntas de un clic y ves al momento qué te conviene.</div>
+  <div><i>2</i><b>Te llamamos cuando elijas</b>Eliges día y franja. Son 15 minutos y es gratis.</div>
   <div><i>3</i><b>Te decimos qué hacer primero</b>Con precio cerrado y sin permanencia. Si no te encaja, no pasa nada.</div>
 </div></div></section>
 <footer><div class="wrap">Crecemia · Agencia de IA y marketing en Granada · <a href="/">crecemia.es</a> · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a></div></footer>
 <nav class="sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842">Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20Chatbot%20de%20WhatsApp" target="_blank" rel="noopener">WhatsApp</a></nav>
-<script>
-(function(){
-  var FORM_URL = 'https://script.google.com/macros/s/AKfycbwBwdnmp4AiEegJpMe1Bm5X-_4w2oKefZ5P_nXAc6L6V8eXDIES44zWcyA5Tt35Fbkx/exec';
-  var s1 = document.getElementById('s1'), s2 = document.getElementById('s2');
-  var need = document.body.getAttribute('data-pre') || '';
-  function toStep2(){ document.getElementById('chosen').textContent = 'Te interesa: ' + need; s1.hidden = true; s2.hidden = false; document.getElementById('fName').focus(); }
-  [].forEach.call(document.querySelectorAll('.chips button'), function(b){
-    b.addEventListener('click', function(){
-      [].forEach.call(document.querySelectorAll('.chips button'), function(x){ x.setAttribute('aria-pressed','false'); });
-      b.setAttribute('aria-pressed','true'); need = b.textContent; toStep2();
-    });
-  });
-  document.getElementById('back').addEventListener('click', function(){ s2.hidden = true; s1.hidden = false; });
-  var form = document.getElementById('lead');
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var name = form.nombre.value.trim(), tel = form.telefono.value.replace(/[^0-9+]/g,''), err = document.getElementById('err');
-    if (!name || tel.replace(/\D/g,'').length < 9){ err.textContent = 'Pon tu nombre y un teléfono para poder llamarte.'; err.hidden = false; return; }
-    err.hidden = true;
-    var btn = document.getElementById('go'); btn.disabled = true; btn.textContent = 'Enviando…';
-    var q = new URLSearchParams(location.search);
-    var data = { tipo: 'Landing Google Ads', nombre: name, empresa: '', contacto: tel, email: '', sitio: '', dia: '', franja: '',
-      servicio: need, pagina: location.pathname.split('/').pop(), url_trap: form.url_trap.value,
-      utm: [q.get('utm_campaign'), q.get('utm_term'), q.get('gclid') ? 'gclid' : ''].filter(Boolean).join(' | ') };
-    function go(){
-      try { if (window.nexbiaConversion) window.nexbiaConversion('landing'); } catch(e) {}
-      try { sessionStorage.setItem('crecemia-lead', name.split(' ')[0]); } catch(e) {}
-      setTimeout(function(){ location.href = 'gracias.html'; }, 400);
-    }
-    function fail(){
-      btn.disabled = false; btn.textContent = 'Quiero que me llaméis →';
-      err.innerHTML = 'No se ha podido enviar. <a href="https://wa.me/34620762842?text=' + encodeURIComponent('Hola, soy ' + name + '. Me interesa: ' + need + '. Mi teléfono: ' + tel) + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
-      err.hidden = false;
-    }
-    fetch(FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).then(go).catch(fail);
-  });
-  if (need) { /* página con servicio ya elegido: se puede saltar el paso 1 */ }
-})();
-</script>
+<script src="lp-test.js?v=1"></script>
 </body>
 </html>
