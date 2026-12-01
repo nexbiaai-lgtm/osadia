@@ -2225,3 +2225,30 @@ h1{letter-spacing:-0.02em;font-weight:800;}
 .sx-opt-other a:hover{background:#F6F1FF;color:#4B3AA6;}
 .sx-opt-other .ico{width:20px;height:20px;color:#9A8FC8;}
 @media (max-width:600px){.sx-dd-hint{display:none}.sx-dd-btn{padding:14px 16px;font-size:1rem}}
+
+/* v9: publicidad subvención FSE+ */
+.fse-strip{background:#fff;border-bottom:1px solid #EEE7FD;}
+.fse-strip .wrap{display:flex;align-items:center;gap:18px;padding-block:14px;}
+.fse-strip img{height:44px;width:auto;flex:none;}
+.fse-strip p{margin:0;font-size:.9rem;line-height:1.5;color:#3C3478;}
+.fse-strip a{color:#4B3AA6;font-weight:600;white-space:nowrap;}
+main > section.fse-sec{padding:56px 0;background:#fff;border-top:1px solid #EEE7FD;}
+.fse-sec h2{margin:0 0 12px;color:#1E1650;font-size:clamp(1.4rem,2.6vw,1.9rem);}
+.fse-lead{margin:0 0 26px;max-width:78ch;color:#3C3478;line-height:1.6;}
+.fse-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-bottom:30px;}
+.fse-cols h3{margin:0 0 6px;font-size:1rem;color:#4B3AA6;}
+.fse-cols p{margin:0;color:#4A4470;line-height:1.55;font-size:.95rem;}
+.fse-logos{display:flex;flex-wrap:wrap;align-items:center;gap:18px 34px;}
+.fse-logos img{height:52px;width:auto;}
+.fse-foot{margin-top:28px;padding:20px 22px;background:#fff;border-radius:16px;}
+.fse-foot .fse-logos img{height:40px;}
+.fse-foot p{margin:12px 0 0;font-size:.8rem;line-height:1.5;color:#4A4470;}
+.fse-foot a{color:#4B3AA6;font-weight:600;}
+@media (max-width:760px){
+  .fse-strip .wrap{flex-direction:column;align-items:flex-start;gap:10px;}
+  .fse-strip img{height:38px;}
+  .fse-cols{grid-template-columns:1fr;gap:18px;}
+  .fse-logos{gap:14px 22px;}
+  .fse-logos img{height:40px;}
+  .fse-foot .fse-logos img{height:32px;}
+}
