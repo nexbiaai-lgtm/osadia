@@ -48,6 +48,7 @@ FACTS = [
     ('Las marcas publican un 30 % menos en redes que hace un año, y su interacción ha subido un 29 %.', 'IAB Spain 2026'),
     ('Más de la mitad de los usuarios con smartphone entra en redes varias veces al día.', 'CNMC'),
     ('En Google Ads, la media de clics por cada 100 veces que sale un anuncio de búsqueda es de 6,6.', 'WordStream by LocaliQ 2026'),
+    ('Cuando Google muestra un resumen con IA, el primer resultado recibe un 58 % menos de clics.', 'Ahrefs 2026'),
 ]
 
 L = lambda url, txt: f'<a href="{url}" target="_blank" rel="noopener">{txt}</a>'
@@ -67,6 +68,11 @@ S_SEJ_CTR = 'https://www.searchenginejournal.com/what-a-good-ctr-for-google-ads/
 S_SEJ_CPL = 'https://www.searchenginejournal.com/what-is-a-good-ctr-for-google-ads/'
 S_FB26 = 'https://searchengineland.com/facebook-ad-costs-fall-as-traffic-and-lead-performance-improvements-report-488433'
 S_RELAUD = 'https://www.relevantaudience.com/general-topics/history-of-google-ads/'
+S_GMODOIA = 'https://blog.google/intl/es-es/productos/la-busqueda-de-google-el-modo-ia-llega-a-espana/'
+S_AHREFS_AIO = 'https://ahrefs.com/es/blog/ai-overviews-reduce-clicks-update/'
+S_SEER_AIO = 'https://searchengineland.com/google-ai-overviews-ctr-recovery-study-475566'
+S_WHITESPARK = 'https://whitespark.ca/blog/case-study-the-prevalence-of-ai-overviews-in-local-search/'
+S_BRIGHTLOCAL = 'https://www.brightlocal.com/research/local-ai-visibility-study/'
 
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
@@ -197,4 +203,44 @@ NEW_POSTS = [
 ''',
   faq=[('¿Cuántas veces hay que publicar en redes sociales?', 'No hay un número mágico. Los datos de 2026 muestran que las marcas que publican menos pero con mejor contenido consiguen más interacción.'),
        ('¿Por qué cada vez es más difícil hacerse viral?', 'Según IAB Spain, la viralidad orgánica de las marcas cayó un 23 % en un año por la competencia por la atención y los cambios de los algoritmos.')]),
+
+ dict(slug='blog-ai-overviews-menos-clics-negocio', date='2026-12-03', min=5, section='SEO y GEO', word='Menos clics',
+  title='AI Overviews y menos clics: cómo afecta a tu negocio la respuesta con IA de Google',
+  desc='Los resúmenes con IA de Google reducen hasta un 58 % los clics al primer resultado. Qué dicen los estudios de 2026 y qué puede hacer un negocio local para seguir apareciendo.',
+  keywords='AI Overviews clics negocio local 2026',
+  lead='Cada vez más búsquedas en Google empiezan con un resumen hecho por inteligencia artificial. La persona lee la respuesta arriba del todo y muchas veces ya no baja a los enlaces. Te contamos qué dicen los últimos estudios y qué hacer si tienes un negocio.',
+  body=f'''
+<h2>Qué son los AI Overviews</h2>
+<p>Son los resúmenes que Google genera con IA encima de los resultados normales. Junto a ellos, desde octubre de 2025 también está en España el {L(S_GMODOIA, 'Modo IA')}, una pestaña donde puedes conversar con el buscador. Según la propia Google, quienes lo usan escriben preguntas dos o tres veces más largas que en una búsqueda clásica.</p>
+<p>Para el usuario es cómodo. Para quien tiene una web, significa que una parte de la gente se queda con la respuesta y no entra en ninguna página.</p>
+
+<h2>Lo que dicen los datos</h2>
+<p>Ahrefs comparó 300.000 búsquedas en Google Search Console, la mitad con resumen de IA y la mitad sin él, entre diciembre de 2023 y diciembre de 2025 ({L(S_AHREFS_AIO, 'estudio de Ahrefs, febrero de 2026')}):</p>
+<div class="data-grid"><div><b>-58 %</b><span>clics al primer resultado cuando hay resumen de IA</span></div><div><b>-34,5 %</b><span>lo que medía el mismo estudio en abril de 2025</span></div><div><b>-19 %</b><span>clics incluso en el décimo resultado</span></div></div>
+<p>Seer Interactive analizó 53 marcas y más de 5 millones de búsquedas hasta febrero de 2026 y encontró algo interesante ({L(S_SEER_AIO, 'Search Engine Land')}):</p>
+<ul>
+<li>Cuando no hay resumen de IA, los resultados orgánicos reciben alrededor de un <strong>3,3 %</strong> de clics.</li>
+<li>Si hay resumen y tu página <strong>aparece citada</strong> dentro de él, ronda el <strong>2,1 %</strong>.</li>
+<li>Si hay resumen y tu página <strong>no aparece</strong>, baja a un <strong>0,9 %</strong>.</li>
+</ul>
+<p>Dicho de otra forma: salir citado en la respuesta de la IA multiplica por más de dos los clics frente a no salir.</p>
+
+<h2>¿Y en las búsquedas locales?</h2>
+<p>Aquí hay buenas noticias para un negocio de barrio. Cuando alguien busca «fontanero en Granada» o «dentista cerca», Google sigue mostrando sobre todo el mapa con fichas. En un estudio de Whitespark de 2025, el mapa salía en el 93 % de las búsquedas con intención local y el resumen de IA solo en el 15 %, mientras que en preguntas informativas («cuánto cuesta una endodoncia») el resumen aparecía en el 92 % ({L(S_WHITESPARK, 'Whitespark')}).</p>
+<p>Y cuando la IA sí recomienda negocios locales, tira mucho de tu ficha. BrightLocal analizó casi dos millones de citas en ChatGPT, el Modo IA y los AI Overviews ({L(S_BRIGHTLOCAL, 'BrightLocal, 2026')}):</p>
+<div class="data-grid"><div><b>28,6 %</b><span>de las citas venían del Perfil de Empresa de Google</span></div><div><b>42 %</b><span>de las citas eran webs de los propios negocios</span></div><div><b>66 %</b><span>de las búsquedas en Google Maps mostraban el negocio, frente a un 32-38 % en las IA</span></div></div>
+
+<h2>Qué puedes hacer desde hoy</h2>
+<ol>
+<li><strong>Cuida tu ficha de Google.</strong> Categorías correctas, horario al día, fotos reales, servicios descritos y respuesta a las reseñas. Es la fuente que más usa la IA para hablar de negocios locales.</li>
+<li><strong>Responde preguntas concretas en tu web.</strong> Precios orientativos, plazos, zonas a las que das servicio, qué incluye cada servicio. Una sección de preguntas frecuentes bien escrita es lo que la IA suele citar.</li>
+<li><strong>Escribe claro y arriba.</strong> La respuesta corta en la primera frase y el detalle después. Así es fácil de resumir y de citar.</li>
+<li><strong>Datos estructurados.</strong> Marcar en el código tu dirección, horario, servicios y preguntas frecuentes ayuda a que los buscadores entiendan tu página.</li>
+<li><strong>Mide más allá de las visitas.</strong> Si las visitas bajan pero suben las llamadas o los mensajes desde la ficha, vas bien. Mira también qué búsquedas te muestran en Search Console.</li>
+</ol>
+<p>El buscador cambia, pero la gente sigue buscando dónde comer, a quién llamar o qué clínica elegir. Lo que cambia es dónde tienes que estar para que te encuentren.</p>
+<p>Si quieres que revisemos tu ficha y tu web para que Google y la IA te tengan en cuenta, mira nuestro servicio de <a href="seo.html">SEO y GEO</a>.</p>
+''',
+  faq=[('¿Los AI Overviews reducen las visitas a mi web?', 'En búsquedas informativas, sí: según Ahrefs, el primer resultado recibe un 58 % menos de clics cuando aparece un resumen de IA. En búsquedas locales el mapa con fichas sigue predominando.'),
+       ('¿Cómo consigo que la IA de Google cite mi negocio?', 'Con una ficha de Google completa y al día, y una web que responda de forma clara a preguntas concretas. Según BrightLocal, el Perfil de Empresa y las webs de los negocios son las fuentes más citadas.')]),
 ]
