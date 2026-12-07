@@ -49,6 +49,7 @@ FACTS = [
     ('Más de la mitad de los usuarios con smartphone entra en redes varias veces al día.', 'CNMC'),
     ('En Google Ads, la media de clics por cada 100 veces que sale un anuncio de búsqueda es de 6,6.', 'WordStream by LocaliQ 2026'),
     ('Cuando Google muestra un resumen con IA, el primer resultado recibe un 58 % menos de clics.', 'Ahrefs 2026'),
+    ('El 40 % de los españoles prevé usar asistentes de IA para sus compras de Navidad y Reyes (el 29 % el año pasado).', 'KPMG y Appinio 2026'),
 ]
 
 L = lambda url, txt: f'<a href="{url}" target="_blank" rel="noopener">{txt}</a>'
@@ -73,6 +74,10 @@ S_AHREFS_AIO = 'https://ahrefs.com/es/blog/ai-overviews-reduce-clicks-update/'
 S_SEER_AIO = 'https://searchengineland.com/google-ai-overviews-ctr-recovery-study-475566'
 S_WHITESPARK = 'https://whitespark.ca/blog/case-study-the-prevalence-of-ai-overviews-in-local-search/'
 S_BRIGHTLOCAL = 'https://www.brightlocal.com/research/local-ai-visibility-study/'
+S_KPMG_GQ26 = 'https://euroweeklynews.com/2026/11/16/spains-christmas-shoppers-are-turning-to-ai-to-find-gifts-and-hunt-down-bargains/'
+S_GOOGLE_NAV26 = 'https://business.google.com/es/think/consumer-insights/holiday-shopping-spain-2026/'
+S_YOUGOV_BF26 = 'https://yougov.com/es-es/informes/55738-el-papel-de-la-ia-en-el-black-friday-y-el-cyber-monday-de-2026'
+S_MD_IANAV26 = 'https://www.marketingdirecto.com/anunciantes-general/publicaciones/que-regalar-esta-navidad-cada-vez-mas-espanoles-preguntan-ia'
 
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
@@ -243,4 +248,51 @@ NEW_POSTS = [
 ''',
   faq=[('¿Los AI Overviews reducen las visitas a mi web?', 'En búsquedas informativas, sí: según Ahrefs, el primer resultado recibe un 58 % menos de clics cuando aparece un resumen de IA. En búsquedas locales el mapa con fichas sigue predominando.'),
        ('¿Cómo consigo que la IA de Google cite mi negocio?', 'Con una ficha de Google completa y al día, y una web que responda de forma clara a preguntas concretas. Según BrightLocal, el Perfil de Empresa y las webs de los negocios son las fuentes más citadas.')]),
+
+ dict(slug='blog-compras-navidad-ia-web-negocio', date='2026-12-07', min=5, section='Webs', word='Navidad e IA',
+  title='Compras de Navidad con IA: cómo preparar la web de tu negocio para 2026',
+  desc='El 40 % de los españoles prevé usar asistentes de IA para comprar estas fiestas. Datos de 2026 y qué revisar en tu web y tu ficha antes de Navidad y Reyes.',
+  keywords='compras de Navidad IA web negocio 2026',
+  lead='Este año muchos regalos no empiezan en Google ni en una tienda, sino en una pregunta a ChatGPT o al Modo IA de Google: «¿qué le regalo a mi padre, que le gusta la cocina?». Repasamos los datos más recientes y lo que conviene revisar en tu web antes de Navidad y Reyes.',
+  body=f'''
+<h2>Cuánta gente comprará con ayuda de la IA</h2>
+<p>El barómetro Golden Quarter de KPMG y Appinio, con 1.200 personas en España, da una idea del salto ({L(S_KPMG_GQ26, 'Euro Weekly News, noviembre de 2026')}):</p>
+<div class="data-grid"><div><b>40 %</b><span>prevé usar asistentes de IA para compras u ocio de noviembre a enero (29 % el año pasado)</span></div><div><b>47 %</b><span>confía mucho o bastante en sus recomendaciones</span></div><div><b>62 %</b><span>de confianza entre quienes tienen de 25 a 34 años</span></div><div><b>1.067 €</b><span>de gasto medio previsto en compras y ocio en esas fechas</span></div></div>
+<p>YouGov apunta en la misma dirección: entre quienes pensaban comprar en Black Friday y Cyber Monday, los que preveían usar IA pasaron del 33 % al 55 % en un año ({L(S_YOUGOV_BF26, 'YouGov, octubre de 2026')}).</p>
+
+<h2>Para qué la usan</h2>
+<p>Un estudio sobre IA y consumo navideño con 1.500 consumidores y 1.200 pymes, publicado el 1 de diciembre ({L(S_MD_IANAV26, 'MarketingDirecto')}), detalla los usos más habituales:</p>
+<ul>
+<li><strong>Buscar ideas de regalo:</strong> el 41,3 %.</li>
+<li><strong>Encontrar ofertas o comprobar si un precio merece la pena:</strong> el 35,5 %.</li>
+<li><strong>Comparar alternativas:</strong> el 70,6 % de quienes ya usan la IA para decidir sus compras.</li>
+</ul>
+<p>Dos cifras del mismo estudio llaman la atención: el 44 % de quienes compran con IA ha dejado de usar comparadores de precios o los usa mucho menos, y el 42 % no contrasta lo que le dice el asistente. Lo que recomiende la IA pesa, y mucho.</p>
+
+<h2>Las empresas lo saben, pero pocas se mueven</h2>
+<p>En ese estudio, el 87,3 % de los directivos cree que aparecer en las respuestas de la IA será fundamental. Sin embargo, solo el 12,2 % ha empezado a hacer algo y apenas un 2,6 % tiene una estrategia definida. Para un negocio pequeño eso es una oportunidad: todavía hay poca competencia.</p>
+
+<h2>Lo que dice Google de estas fechas</h2>
+<p>Con sus datos de búsquedas en España, Google destaca varios patrones útiles para cualquier tienda o servicio local ({L(S_GOOGLE_NAV26, 'Think with Google, octubre de 2026')}):</p>
+<ul>
+<li>En diciembre se mantiene el 95 % de los clics de noviembre, y el coste por clic en publicidad es un 15 % más bajo.</li>
+<li>Las búsquedas de «cerca de mí» crecieron un 44 % en torno al Black Friday y un 37 % en el puente de diciembre de 2025.</li>
+<li>Las búsquedas de envío rápido subieron un 50 % antes de Navidad y un 150 % antes de Reyes.</li>
+<li>Tres de cada cuatro compradores dicen que los resúmenes y el Modo IA les ayudan a decidir antes, según una encuesta de Ipsos para Google en 25 países.</li>
+</ul>
+
+<h2>Qué revisar en tu web esta semana</h2>
+<ol>
+<li><strong>Precios y disponibilidad a la vista.</strong> Si un asistente no encuentra cuánto cuesta algo o si hay existencias, recomendará a otro.</li>
+<li><strong>Fichas de producto que respondan preguntas.</strong> Para quién es, medidas, materiales, qué incluye. Escrito como lo preguntaría un cliente: «regalo para alguien que empieza a correr».</li>
+<li><strong>Plazos de entrega y fechas límite.</strong> Indica hasta qué día llega antes de Nochebuena y antes de Reyes, y si se puede recoger en tienda.</li>
+<li><strong>Horarios especiales de fiestas.</strong> En la web y en tu Perfil de Empresa de Google. Con tantas búsquedas «cerca de mí», un horario equivocado es una venta perdida.</li>
+<li><strong>Página rápida en el móvil.</strong> Casi todas estas búsquedas se hacen desde el teléfono, y si la página tarda, la gente vuelve atrás.</li>
+<li><strong>Ideas de regalo por presupuesto.</strong> Una página con «regalos de menos de 30 €» o «para amantes del vino» encaja muy bien con cómo pregunta la gente a la IA.</li>
+</ol>
+<p>Aún quedan semanas de compras hasta Reyes. Pequeños cambios hechos ahora pueden notarse este mismo mes.</p>
+<p>Si tu web necesita un repaso para estar lista, mira cómo trabajamos en <a href="web.html">diseño de páginas web</a>.</p>
+''',
+  faq=[('¿Cuántos españoles usan la IA para las compras de Navidad?', 'Según el barómetro Golden Quarter 2026 de KPMG y Appinio, el 40 % prevé usar asistentes de IA para compras u ocio entre noviembre y enero, frente al 29 % del año anterior.'),
+       ('¿Qué necesita mi web para que la IA recomiende mis productos?', 'Precios y disponibilidad visibles, fichas de producto que respondan preguntas concretas, plazos de entrega claros y horarios actualizados en la web y en tu ficha de Google.')]),
 ]
