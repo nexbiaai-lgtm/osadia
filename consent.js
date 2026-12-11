@@ -1,7 +1,8 @@
 /* Crecemia — banner de cookies + etiqueta de Google Ads (Consent Mode v2, modo básico) + Microsoft Clarity
    Ni la etiqueta de Google ni Clarity se cargan hasta que el visitante pulsa «Aceptar».
    Conversión «Contacto»: solo cuando el formulario de reserva o el de auditoría GEO se envían bien.
-   Los botones de WhatsApp y de llamar no cuentan como conversión. */
+   Desde dic. 2026 también cuentan los clics en «Llamar» (tel:) y «WhatsApp» (wa.me), con etiqueta llamada / whatsapp,
+   y se mandan como evento a Clarity para verlos aunque no haya conversión. */
 (function(){
   var TAG_ID = 'GTM-N9B7QQNZ';
   var ADS_ID = 'AW-18571290832';
@@ -106,6 +107,24 @@
     });
   }
   window.nexbiaCookieSettings = showBanner;
+
+  // ---- Clics de contacto: llamar y WhatsApp ----
+  function contactKind(a){
+    var h = (a.getAttribute('href') || '').toLowerCase();
+    if (h.indexOf('tel:') === 0) return 'llamada';
+    if (h.indexOf('wa.me/') > -1 || h.indexOf('api.whatsapp.com') > -1) return 'whatsapp';
+    return null;
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var kind = contactKind(a);
+    if (!kind) return;
+    var where = a.getAttribute('data-contact') ? 'barra-movil' : 'pagina';
+    try { if (typeof window.clarity === 'function') { window.clarity('event', 'contacto-' + kind); window.clarity('set', 'contacto', kind + '-' + where); } } catch(x) {}
+    try { if (loaded && typeof window.gtag === 'function') window.gtag('event', 'contacto_click', { metodo: kind, ubicacion: where, pagina: location.pathname }); } catch(x) {}
+    conversion(kind);
+  }, true);
 
   function init(){
     watchShown('bookOk', 'reserva');

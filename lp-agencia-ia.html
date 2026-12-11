@@ -46,11 +46,14 @@ h1 span{color:#6A3DD8}.sub{font-size:18px;color:#4A3D6B;margin:0 0 22px}
 footer{padding:24px 0 110px;font-size:13px;color:#6B5F8A;text-align:center}
 .sticky{display:none}
 @media (max-width:860px){.hero{grid-template-columns:1fr;grid-template-areas:'head' 'card' 'details';row-gap:22px;padding-top:8px}.sub{font-size:16px;margin-bottom:0}h1{margin-top:0}.card{position:static}.steps3{grid-template-columns:1fr}
- .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -8px 24px rgba(45,25,110,.12)}
- .sticky a{flex:1;text-align:center;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 8px}
- .sticky .c{background:#4B3AA6;color:#fff}.sticky .w{background:#E9FBF1;color:#0E7A43}.lp-call{display:none}}
+}
+@media (max-width:767px){
+ .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:2147483001;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -8px 24px rgba(45,25,110,.14)}
+ .sticky a{flex:0 0 calc(50% - 4px);display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;text-decoration:none;font-weight:800;font-size:17px;border-radius:14px}
+ .sticky svg{width:22px;height:22px;flex:none}
+ .sticky .c{background:#4B3AA6;color:#fff}.sticky .w{background:#25D366;color:#fff}.lp-call{display:none}}
 </style>
-<script src="consent.js?v=5"></script>
+<script src="consent.js?v=6"></script>
 <style>.fse-foot{max-width:1080px;margin:24px auto 0;padding:20px 22px;background:#fff;border-radius:16px;text-align:left}.fse-logos{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px}.fse-logos img{height:40px;width:auto}.fse-foot p{margin:12px 0 0;font-size:.8rem;line-height:1.5;color:#4A4470}.fse-foot a{color:#4B3AA6;font-weight:600}@media(max-width:760px){.fse-logos img{height:32px}}</style>
 </head>
 <body data-pre="">
@@ -76,7 +79,7 @@ footer{padding:24px 0 110px;font-size:13px;color:#6B5F8A;text-align:center}
 </div></div></section>
 <footer><div class="wrap">Crecemia · Agencia de IA y marketing en Granada · <a href="/">crecemia.es</a> · <a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a></div><div class="fse-foot"><div class="fse-logos"><img src="/fse-ue-cofinanciado.png" width="514" height="120" alt="Cofinanciado por la Unión Europea" loading="lazy"><img src="/fse-ministerio-fondos-europeos.png" width="865" height="120" alt="Ministerio de Trabajo y Economía Social. Fondos Europeos" loading="lazy"><img src="/fse-junta-andalucia.png" width="365" height="120" alt="Junta de Andalucía. Consejería de Empleo, Empresa y Trabajo Autónomo" loading="lazy"></div><p>Daniel Mata Jiménez ha recibido una subvención de la Junta de Andalucía, financiada por la Unión Europea con cargo al Programa FSE+ Andalucía 2021-2027, para el fomento del trabajo autónomo en Andalucía (Línea 2, medida B). <a href="/#ayuda-fse">Más información</a></p></div>
 </footer>
-<nav class="sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842">Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa" target="_blank" rel="noopener">WhatsApp</a></nav>
+<nav class="sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842" data-contact="llamada"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20vengo%20de%20la%20web%20y%20quiero%20info%20sobre%20IA%20para%20mi%20negocio" target="_blank" rel="noopener" data-contact="whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.4-.12-.56.12-.64.8-.79.97-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.72-1.33a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.35-.77-1.85s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.58 11.2 11.2 0 0 0 4.3 3.8c1.6.69 2.23.75 3.03.63a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .15-1.2c-.06-.1-.23-.17-.48-.29z"/></svg>WhatsApp</a></nav>
 <script src="lp-test.js?v=1"></script>
 </body>
 </html>
