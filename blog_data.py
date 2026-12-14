@@ -79,6 +79,10 @@ S_GOOGLE_NAV26 = 'https://business.google.com/es/think/consumer-insights/holiday
 S_YOUGOV_BF26 = 'https://yougov.com/es-es/informes/55738-el-papel-de-la-ia-en-el-black-friday-y-el-cyber-monday-de-2026'
 S_MD_IANAV26 = 'https://www.marketingdirecto.com/anunciantes-general/publicaciones/que-regalar-esta-navidad-cada-vez-mas-espanoles-preguntan-ia'
 
+S_MUYPYMES_IA26 = 'https://www.muypymes.com/2026/12/09/mitad-empresas-invierte-ia-quedarse-atras'
+S_CEIM_IA26 = 'https://www.eldiariodemadrid.es/economia/empresas/inteligencia-artificial-pymes-productividad-estudio-ceim-madrid/20261201114528148458.html'
+S_HOLDED26 = 'https://emprendedores.es/gestion/holded-informe-emprende-2026/'
+
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
   title='12 curiosidades de las redes sociales en España que quizá no sabías (2026)',
@@ -295,4 +299,47 @@ NEW_POSTS = [
 ''',
   faq=[('¿Cuántos españoles usan la IA para las compras de Navidad?', 'Según el barómetro Golden Quarter 2026 de KPMG y Appinio, el 40 % prevé usar asistentes de IA para compras u ocio entre noviembre y enero, frente al 29 % del año anterior.'),
        ('¿Qué necesita mi web para que la IA recomiende mis productos?', 'Precios y disponibilidad visibles, fichas de producto que respondan preguntas concretas, plazos de entrega claros y horarios actualizados en la web y en tu ficha de Google.')]),
+
+ dict(slug='blog-invertir-ia-pyme-por-donde-empezar', date='2026-12-14', min=5, section='IA y automatización', word='IA con cabeza',
+  title='Invertir en IA en una pyme: cómo empezar sin hacerlo por miedo a quedarse atrás',
+  desc='Casi la mitad de las empresas españolas invierte en IA para no quedarse atrás. Datos de diciembre de 2026 y cinco pasos para que una pyme empiece con cabeza.',
+  keywords='invertir en IA pyme por dónde empezar 2026',
+  lead='La inteligencia artificial está en todas las conversaciones de empresa, y eso empuja a muchos negocios a comprar herramientas antes de saber para qué las quieren. Los estudios publicados estas semanas lo confirman. Te contamos qué dicen y cómo empezar de forma ordenada.',
+  body=f'''
+<h2>Muchas empresas compran IA por presión</h2>
+<p>El Barómetro IA: Empresa y Sostenibilidad 2026, publicado el 9 de diciembre, preguntó a empresas españolas por qué habían invertido en inteligencia artificial ({L(S_MUYPYMES_IA26, 'MuyPymes')}):</p>
+<div class="data-grid"><div><b>48 %</b><span>invirtió en IA para no quedarse atrás frente a la competencia</span></div><div><b>18 %</b><span>partió de una necesidad que ya tenía identificada</span></div><div><b>33,6 %</b><span>de las empresas de 10 o más empleados usó IA a principios de 2026 (INE)</span></div><div><b>21,4 %</b><span>en las empresas de menos de 10 empleados (INE)</span></div></div>
+<p>Dicho de otro modo: por cada empresa que empezó por un problema concreto, casi tres lo hicieron por miedo a perder el tren. Ahí suele estar el origen de muchas suscripciones que se pagan cada mes y casi nadie usa.</p>
+
+<h2>Cuando se usa bien, se nota</h2>
+<p>Las pymes que ya trabajan con IA hablan de resultados. Un informe de la Cátedra Adecco-CEU presentado por CEIM en Madrid el 1 de diciembre ({L(S_CEIM_IA26, 'El Diario de Madrid')}) recoge que:</p>
+<ul>
+<li>El <strong>86,6 %</strong> de las pymes consultadas cree que la IA mejora su productividad.</li>
+<li>Casi la mitad dice que libera tiempo de su equipo para tareas de más valor.</li>
+<li>Siete de cada diez prevén aumentar su inversión.</li>
+<li>Sin embargo, solo <strong>una de cada cinco</strong> tiene una adopción avanzada.</li>
+</ul>
+<p>Las áreas donde más se nota son marketing y ventas, atención al cliente y tareas administrativas.</p>
+<p>El Informe Emprende 2026 de Holded y Toluna, con 1.530 emprendedores y autónomos, pone cifras al tiempo ({L(S_HOLDED26, 'Emprendedores')}): quienes usan IA calculan que se ahorran de media <strong>13,3 horas a la semana</strong>. Los usos más habituales son crear contenido y marketing (47,8 %), analizar datos (31,7 %), gestión y administración (30,7 %) y atención al cliente (29,1 %). Las principales barreras que citan son el coste (37 %), la falta de conocimiento (28,6 %) y la dificultad técnica (27,3 %).</p>
+
+<h2>Cinco pasos para empezar con cabeza</h2>
+<ol>
+<li><strong>Apunta qué te quita tiempo.</strong> Durante una semana, anota las tareas que se repiten: contestar las mismas preguntas por WhatsApp, coger el teléfono para dar citas, pasar facturas a mano, escribir publicaciones. Esa lista vale más que cualquier catálogo de herramientas.</li>
+<li><strong>Elige un solo proceso.</strong> El que más se repite y menos riesgo tiene si algo falla. Para muchos negocios es la atención de mensajes o las reservas, porque pasan a diario y es fácil comprobar si funciona.</li>
+<li><strong>Pon un número antes de empezar.</strong> Llamadas perdidas al día, horas dedicadas a responder, citas que no se presentan. Sin una cifra de partida, a los tres meses no sabrás si ha servido.</li>
+<li><strong>Prueba con poco dinero y poco tiempo.</strong> Un piloto de cuatro a seis semanas, con un responsable claro en tu equipo, y revisando cada semana qué ha respondido bien y qué no.</li>
+<li><strong>Decide con los datos.</strong> Si el número ha mejorado, amplía al siguiente proceso. Si no, ajusta o cambia. Así la inversión crece al ritmo de los resultados y no de las modas.</li>
+</ol>
+
+<h2>Lo que conviene evitar</h2>
+<ul>
+<li><strong>Contratar varias herramientas a la vez</strong> sin que hablen entre ellas. Acabas copiando datos de una a otra.</li>
+<li><strong>Dejar la IA sin supervisión</strong> en lo que toca a clientes. Al principio, revisa respuestas y deja siempre una forma fácil de hablar con una persona.</li>
+<li><strong>Olvidar la privacidad.</strong> Si la herramienta trata datos de clientes, comprueba dónde se guardan y qué dice tu política de privacidad.</li>
+</ul>
+<p>La IA da mejores resultados cuando resuelve algo que ya te duele. Empezar pequeño, medir y crecer es más lento que comprarlo todo de golpe, pero sale bastante más barato.</p>
+<p>Si quieres que veamos juntos qué proceso de tu negocio conviene automatizar primero, mira nuestro servicio de <a href="automatizaciones.html">automatizaciones con IA</a>.</p>
+''',
+  faq=[('¿Por qué invierten en IA las empresas españolas?', 'Según el Barómetro IA: Empresa y Sostenibilidad 2026, el 48 % lo hizo para no quedarse atrás frente a la competencia y solo el 18 % partió de una necesidad ya identificada.'),
+       ('¿Por dónde debe empezar una pyme con la IA?', 'Por un único proceso repetitivo y medible, como responder mensajes o gestionar reservas, con una cifra de partida y un piloto de pocas semanas antes de ampliar.')]),
 ]
