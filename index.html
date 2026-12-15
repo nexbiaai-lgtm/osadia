@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Sora:wght@800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=34">
+<link rel="stylesheet" href="styles.css?v=35">
 <meta property="og:title" content="Agencia de IA y marketing en Granada | Crecemia">
 <meta property="og:description" content="Agencia de IA y marketing en Granada. Atendemos tus llamadas y WhatsApp, llenamos tu agenda y hacemos que te encuentren en Google. Primera llamada gratis.">
 <meta property="og:type" content="website">
@@ -108,7 +108,15 @@
 <div class="wrap opt-hero">
   <h1>Más clientes para tu negocio, <span class="hl-hand">sin vivir pegado al móvil</span></h1>
   <p class="lead">Somos Crecemia, una agencia de Granada. Hacemos tu web, llevamos tus redes y te montamos un asistente que contesta llamadas y WhatsApp cuando tú no puedes.</p>
-  <div class="qf-hero" data-quick-form></div>
+  <div class="hv" id="hv">
+    <video id="hvv" playsinline muted autoplay preload="metadata" poster="video-portada.jpg" aria-label="Vídeo de presentación de Crecemia con Daniel Mata">
+      <source src="video-portada-720.mp4" type="video/mp4" media="(max-width: 900px)">
+      <source src="video-portada-1080.mp4" type="video/mp4">
+    </video>
+    <button type="button" class="hv-snd" id="hvSnd"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>Ver con sonido</span></button>
+    <div class="hv-cue" id="hvCue" aria-hidden="true">Pide tu llamada aquí abajo <span>↓</span></div>
+  </div>
+  <div class="qf-hero" data-quick-form id="hvForm"></div>
   <a class="hero-wa qf-wa" href="https://wa.me/34620762842" target="_blank" rel="noopener">o escríbenos por WhatsApp</a>
   <div class="slot"><div class="optB">
 <div class="demo"><span style="font:600 .8rem Inter;opacity:.85;text-transform:uppercase;letter-spacing:.06em">Pruébalo ahora</span><h3>Llama y habla con nuestra recepcionista de IA</h3><p>Es la demo de una clínica: pide cita, pregunta horarios o precios. Así atendería tu teléfono.</p><a class="call" href="tel:+34936940926">📞 936 94 09 26</a><small>Llamada normal, sin registro</small></div>
@@ -340,5 +348,14 @@
 </a></aside>
 
 <script src="script.js?v=39fac977"></script>
-<nav class="m-sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842">📞 Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa" target="_blank" rel="noopener">WhatsApp</a></nav></body>
+<nav class="m-sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842">📞 Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa" target="_blank" rel="noopener">WhatsApp</a></nav><script>(function(){var v=document.getElementById('hvv');if(!v)return;var b=document.getElementById('hvSnd'),c=document.getElementById('hvCue'),f=document.getElementById('hvForm'),CL=34.8,shown=false;
+function ev(n){try{if(typeof window.clarity==='function')window.clarity('event',n)}catch(e){}}
+b.addEventListener('click',function(){v.muted=false;v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});b.hidden=true;ev('video-sonido')});
+v.addEventListener('play',function(){ev('video-play')},{once:true});
+v.addEventListener('timeupdate',function(){if(v.currentTime>=CL&&!shown){shown=true;c.classList.add('on');if(f)f.classList.add('hv-pulse')}if(v.currentTime<CL-1&&shown){shown=false;c.classList.remove('on');if(f)f.classList.remove('hv-pulse')}});
+v.addEventListener('ended',function(){ev('video-fin');if(v.muted){b.hidden=false}});
+v.addEventListener('click',function(){if(v.muted){b.click()}else if(v.paused){v.play()}else{v.pause()}});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(!x.isIntersecting&&!v.paused&&v.muted)v.pause();else if(x.isIntersecting&&v.paused&&v.muted&&!v.ended)v.play().catch(function(){})})},{threshold:.25}).observe(v)}
+})();</script>
+</body>
 </html>
