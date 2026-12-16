@@ -52,6 +52,22 @@ footer{padding:24px 0 110px;font-size:13px;color:#6B5F8A;text-align:center}
 </style>
 <script src="consent.js?v=6"></script>
 <style>.fse-foot{max-width:1080px;margin:24px auto 0;padding:20px 22px;background:#fff;border-radius:16px;text-align:left}.fse-logos{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px}.fse-logos img{height:40px;width:auto}.fse-foot p{margin:12px 0 0;font-size:.8rem;line-height:1.5;color:#4A4470}.fse-foot a{color:#4B3AA6;font-weight:600}@media(max-width:760px){.fse-logos img{height:32px}}</style>
+<style>
+.hv{position:relative;width:100%;margin:22px 0 26px;border-radius:20px;overflow:hidden;background:#1E1650;box-shadow:0 24px 60px -28px rgba(30,22,80,.55);aspect-ratio:16/9}
+.hv video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.hv-snd{position:absolute;right:12px;top:12px;display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:10px 16px;min-height:44px;background:rgba(255,255,255,.95);color:#1E1650;font:700 15px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.hv-snd svg{width:20px;height:20px}.hv-snd:focus-visible{outline:3px solid #C6A9FF;outline-offset:3px}
+.hv-cue{position:absolute;left:50%;top:12px;transform:translate(-50%,-16px);opacity:0;pointer-events:none;background:#B8F5D0;color:#0B3B22;font:800 15px Inter,system-ui,sans-serif;padding:9px 16px;border-radius:999px;transition:opacity .35s,transform .35s;white-space:nowrap}
+.hv-cue.on{opacity:1;transform:translate(-50%,0)}.hv-snd:not([hidden])~.hv-cue.on{top:66px}
+.hv-cue .m{display:none}.hv-cue i{display:inline-block;font-style:normal;animation:hvR 1s infinite}
+@keyframes hvR{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+@keyframes hvD{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.hv-pulse{animation:hvP 1.4s ease-in-out 3}
+@keyframes hvP{0%,100%{box-shadow:0 24px 60px rgba(45,25,110,.14),0 0 0 0 rgba(122,79,209,0)}50%{box-shadow:0 24px 60px rgba(45,25,110,.14),0 0 0 10px rgba(122,79,209,.3)}}
+@media (max-width:860px){.hv-cue .d{display:none}.hv-cue .m{display:inline}.hv-cue i{animation-name:hvD}}
+@media (max-width:700px){.hv{border-radius:16px;margin:18px 0 0}.hv-snd{top:8px;right:8px;padding:8px 12px;min-height:40px;font-size:13px}.hv-snd svg{width:18px;height:18px}.hv-snd:not([hidden])~.hv-cue.on{top:54px}.hv-cue{font-size:13px}}
+@media (prefers-reduced-motion:reduce){.hv-cue i,.hv-pulse{animation:none}}
+</style>
 </head>
 <body data-pre="Chatbot de WhatsApp">
 <div class="wrap">
@@ -60,6 +76,13 @@ footer{padding:24px 0 110px;font-size:13px;color:#6B5F8A;text-align:center}
     <section class="head">
       <h1>Tu WhatsApp <span>responde y da citas solo</span></h1>
       <p class="sub">Un asistente con IA contesta en segundos, resuelve dudas y reserva citas con tus horarios y precios, también a las 11 de la noche. Desde 99 €/mes.</p>
+          <div class="hv" id="hv">
+        <video id="hvv" playsinline muted autoplay preload="metadata" poster="video-portada.jpg" aria-label="Vídeo de presentación de Crecemia con Daniel Mata">
+          <source src="video-portada-720.mp4" type="video/mp4">
+        </video>
+        <button type="button" class="hv-snd" id="hvSnd"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span>Ver con sonido</span></button>
+        <div class="hv-cue" id="hvCue" aria-hidden="true"><span class="d">Haz el test gratis aquí al lado <i>→</i></span><span class="m">Haz el test gratis aquí abajo <i>↓</i></span></div>
+      </div>
     </section>
     <section class="details">
       <ul class="ticks"><li>Responde en segundos, a cualquier hora</li><li>Agenda citas sin que toques el móvil</li><li>Te avisa cuando hace falta una persona</li><li>Sin permanencia: si no te sirve, lo quitamos</li></ul>
@@ -78,5 +101,14 @@ footer{padding:24px 0 110px;font-size:13px;color:#6B5F8A;text-align:center}
 </footer>
 <nav class="sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842">Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20Chatbot%20de%20WhatsApp" target="_blank" rel="noopener">WhatsApp</a></nav>
 <script src="lp-test.js?v=1"></script>
+<script>(function(){var v=document.getElementById('hvv');if(!v)return;var b=document.getElementById('hvSnd'),c=document.getElementById('hvCue'),f=document.getElementById('lpTest'),CL=34.8,shown=false;
+function ev(n){try{if(typeof window.clarity==='function')window.clarity('event',n)}catch(e){}}
+b.addEventListener('click',function(){v.muted=false;v.currentTime=0;var p=v.play();if(p&&p.catch)p.catch(function(){});b.hidden=true;ev('lp-video-sonido')});
+v.addEventListener('play',function(){ev('lp-video-play')},{once:true});
+v.addEventListener('timeupdate',function(){if(v.currentTime>=CL&&!shown){shown=true;c.classList.add('on');if(f)f.classList.add('hv-pulse')}if(v.currentTime<CL-1&&shown){shown=false;c.classList.remove('on');if(f)f.classList.remove('hv-pulse')}});
+v.addEventListener('ended',function(){ev('lp-video-fin');if(v.muted){b.hidden=false}});
+v.addEventListener('click',function(){if(v.muted){b.click()}else if(v.paused){v.play()}else{v.pause()}});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(!x.isIntersecting&&!v.paused&&v.muted)v.pause();else if(x.isIntersecting&&v.paused&&v.muted&&!v.ended)v.play().catch(function(){})})},{threshold:.25}).observe(v)}
+})();</script>
 </body>
 </html>
