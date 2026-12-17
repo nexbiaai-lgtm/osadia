@@ -83,6 +83,12 @@ S_MUYPYMES_IA26 = 'https://www.muypymes.com/2026/12/09/mitad-empresas-invierte-i
 S_CEIM_IA26 = 'https://www.eldiariodemadrid.es/economia/empresas/inteligencia-artificial-pymes-productividad-estudio-ceim-madrid/20261201114528148458.html'
 S_HOLDED26 = 'https://emprendedores.es/gestion/holded-informe-emprende-2026/'
 
+S_FEATURED_ACT = 'https://seroundtable.com/google-ads-featured-actions-42655.html'
+S_FEATURED_ACT2 = 'https://ppc.land/googles-search-app-pins-its-own-contact-banner-over-advertisers-pages/'
+S_GA_IP27 = 'https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/'
+S_AI_MATCH = 'https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/'
+S_PMAX_IMG = 'https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in'
+
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
   title='12 curiosidades de las redes sociales en España que quizá no sabías (2026)',
@@ -342,4 +348,52 @@ NEW_POSTS = [
 ''',
   faq=[('¿Por qué invierten en IA las empresas españolas?', 'Según el Barómetro IA: Empresa y Sostenibilidad 2026, el 48 % lo hizo para no quedarse atrás frente a la competencia y solo el 18 % partió de una necesidad ya identificada.'),
        ('¿Por dónde debe empezar una pyme con la IA?', 'Por un único proceso repetitivo y medible, como responder mensajes o gestionar reservas, con una cifra de partida y un piloto de pocas semanas antes de ampliar.')]),
+ dict(slug='blog-novedades-google-ads-diciembre-2026', date='2026-12-17', min=5, section='Publicidad', word='Google Ads al día',
+  title='Novedades de Google Ads en diciembre de 2026: lo que cambia para un pequeño negocio',
+  desc='Botón de WhatsApp sobre tu web, IPs de Analytics en Google Ads desde febrero y anuncios en respuestas con IA. Qué revisar en tu cuenta este mes.',
+  keywords='novedades Google Ads diciembre 2026 pequeño negocio',
+  lead='Google ha movido varias piezas de su plataforma de anuncios en las primeras semanas de diciembre. Algunas se activan solas en tu cuenta, y una de ellas obliga a revisar el aviso de cookies antes del 1 de febrero. Te resumimos las cuatro que más afectan a un negocio pequeño y qué hacer con cada una.',
+  body=f'''
+<h2>Cuatro cambios en dos semanas</h2>
+<div class="data-grid"><div><b>1 dic</b><span>Google presenta las «acciones destacadas» en anuncios de búsqueda</span></div><div><b>4 dic</b><span>Las imágenes de tu web se usan por defecto en campañas Performance Max nuevas</span></div><div><b>4 dic</b><span>Concordancia exacta y de frase pueden salir dentro de las respuestas con IA</span></div><div><b>1 feb 2027</b><span>Google Ads podrá usar las IPs que recoge Analytics en Europa</span></div></div>
+
+<h2>1. Un botón de WhatsApp o llamada encima de tu web</h2>
+<p>Google está probando una función llamada acciones destacadas (featured actions). Cuando alguien toca tu anuncio desde la app de Google, tu página se abre con una barra de Google arriba que ofrece una sola acción: llamar, escribir por WhatsApp o rellenar un formulario. Es Google quien decide cuál mostrar ({L(S_FEATURED_ACT, 'Search Engine Roundtable')}).</p>
+<ul>
+<li>Está en fase beta y de momento llega a un número limitado de anunciantes.</li>
+<li>Se activa sola en las campañas que tienen alguna conversión de contacto (llamadas, mensajes o formularios) y que no miden las llamadas de la web con la etiqueta de Google.</li>
+<li>Se desactiva desde Configuración de la cuenta, en el apartado de acciones destacadas, eligiendo «Desactivado» para cada tipo de acción ({L(S_FEATURED_ACT2, 'PPC Land')}).</li>
+</ul>
+<p>Para una peluquería, una clínica o un taller puede ser útil: el cliente tiene el botón a mano sin buscarlo. El problema llega si ya tienes tu propio botón de WhatsApp o un formulario mejor pensado, porque la barra de Google se pone por encima. Si te llegan contactos por esa vía, asegúrate de que alguien contesta rápido o de que un asistente responde fuera de horario.</p>
+
+<h2>2. Performance Max usará fotos de tu web aunque lo tuvieras apagado</h2>
+<p>Desde el 4 de diciembre, las campañas Performance Max que se crean nuevas tienen activada por defecto la extracción de imágenes: Google toma fotos de tu web para montar anuncios. Lo hace aunque en la cuenta tengas desactivadas las imágenes dinámicas. Las campañas que ya existían conservan su configuración ({L(S_PMAX_IMG, 'blog de desarrolladores de Google Ads')}).</p>
+<p>Si en tu web hay fotos antiguas, de baja calidad o de productos que ya no vendes, revisa este ajuste en cada campaña nueva o limpia antes la web.</p>
+
+<h2>3. Anuncios dentro de las respuestas con IA de Google</h2>
+<p>Google confirmó el 4 de diciembre que las palabras clave en concordancia exacta y de frase ya pueden mostrar anuncios dentro de los resúmenes con IA y del Modo IA, siempre que la búsqueda tenga una intención de compra clara. Hasta ahora ese espacio quedaba para la concordancia amplia y las campañas automáticas ({L(S_AI_MATCH, 'PPC Land')}).</p>
+<p>En España aún no te afecta de forma directa: los anuncios dentro de esas respuestas solo funcionan en inglés y en una lista de países donde no está el nuestro. Los anuncios encima o debajo de los resúmenes con IA sí funcionan en más de 200 países. Conviene tenerlo en el radar para 2027, porque cuando llegue al español cambiará dónde aparece tu anuncio y cuánto pagas por cada contacto.</p>
+
+<h2>4. Desde febrero, tu aviso de cookies tiene que contarlo</h2>
+<p>A partir del 1 de febrero de 2027, las direcciones IP que recoge Google Analytics de visitantes del Espacio Económico Europeo, Reino Unido y Suiza podrán pasar a la cuenta de Google Ads vinculada para medir y personalizar anuncios. Google lo comunicó por correo el 2 de diciembre ({L(S_GA_IP27, 'PPC Land')}).</p>
+<p>Lo que pide Google a los anunciantes europeos:</p>
+<ol class="facts">
+<li>Que el aviso de cookies explique que la IP se usará para medir o personalizar anuncios, si es tu caso.</li>
+<li>Que el consentimiento se pida antes de que se carguen las etiquetas publicitarias.</li>
+<li>Que la señal de consentimiento llegue a Google mediante el modo de consentimiento o el marco TCF.</li>
+<li>Que guardes registro de esos consentimientos.</li>
+</ol>
+<p>Si tu web tiene Analytics vinculado a Google Ads, enero es buen mes para revisar el banner de cookies y la política de privacidad.</p>
+
+<h2>Qué revisar en tu cuenta este mes</h2>
+<ul>
+<li>Entra en Configuración de la cuenta y decide si quieres las acciones destacadas activas.</li>
+<li>Comprueba la extracción de imágenes en cualquier Performance Max que crees a partir de ahora.</li>
+<li>Pide a quien gestione tu web que revise el aviso de cookies y el modo de consentimiento antes del 1 de febrero.</li>
+<li>Anota qué búsquedas te traen clientes: te servirá cuando los anuncios en respuestas con IA lleguen al español.</li>
+</ul>
+<p>Si prefieres que alguien vigile estos cambios por ti y ajuste tus campañas, cuéntanos tu caso en nuestro servicio de <a href="publicidad-online.html">publicidad en Google y Meta</a>.</p>
+''',
+  faq=[('¿Qué son las acciones destacadas de Google Ads?', 'Una barra de Google que aparece encima de tu web cuando alguien llega desde un anuncio en la app de Google, con un botón para llamar, escribir por WhatsApp o rellenar un formulario. Está en beta y se puede desactivar en la configuración de la cuenta.'),
+       ('¿Qué cambia en Google Ads el 1 de febrero de 2027?', 'Google Ads podrá usar las direcciones IP que recoge Google Analytics de visitantes europeos para medir y personalizar anuncios, así que el aviso de cookies debe explicarlo y el consentimiento debe pedirse antes de cargar las etiquetas.')]),
 ]
