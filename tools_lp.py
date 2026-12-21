@@ -4,8 +4,8 @@ import re, json
 
 LOGO = open('/home/claude/out/crecemia/logo/crecemia-logo-color.svg').read()
 LOGO = re.sub(r'width="\d+" height="\d+"', '', LOGO, count=1).replace('<svg', '<svg class="lp-logo" role="img" aria-label="Crecemia"', 1)
-WA = 'https://wa.me/34620762842'
-TEL = '+34620762842'
+WA = 'https://wa.me/34656354855'
+TEL = '+34656354855'
 
 PAGES = {
     'lp-agencia-ia': dict(
@@ -108,7 +108,7 @@ JS = '''
     }
     function fail(){
       btn.disabled = false; btn.textContent = 'Quiero que me llaméis →';
-      err.innerHTML = 'No se ha podido enviar. <a href="https://wa.me/34620762842?text=' + encodeURIComponent('Hola, soy ' + name + '. Me interesa: ' + need + '. Mi teléfono: ' + tel) + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
+      err.innerHTML = 'No se ha podido enviar. <a href="https://wa.me/34656354855?text=' + encodeURIComponent('Hola, soy ' + name + '. Me interesa: ' + need + '. Mi teléfono: ' + tel) + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
       err.hidden = false;
     }
     fetch(FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).then(go).catch(fail);
@@ -140,7 +140,7 @@ def page(slug, p):
 </head>
 <body data-pre="{p['pre']}">
 <div class="wrap">
-  <div class="lp-top">{LOGO}<a class="lp-call" href="tel:{TEL}">Llamar · 620 76 28 42</a></div>
+  <div class="lp-top">{LOGO}<a class="lp-call" href="tel:{TEL}">Llamar · 656 35 48 55</a></div>
   <main class="hero">
     <section class="head">
       <h1>{p['h1']}</h1>
@@ -155,7 +155,7 @@ def page(slug, p):
         <div class="step">Paso 1 de 2</div>
         <h2 id="ft">¿Qué necesitas?</h2>
         <div class="chips">{chips}</div>
-        <p class="or">o llámanos al <a href="tel:{TEL}"><b>620 76 28 42</b></a></p>
+        <p class="or">o llámanos al <a href="tel:{TEL}"><b>656 35 48 55</b></a></p>
       </div>
       <div id="s2" hidden>
         <div class="step">Paso 2 de 2</div>

@@ -102,7 +102,7 @@ main = f'''<main>
   <p class="lead">Montamos y llevamos tus campañas de Google Ads y Meta Ads (Facebook e Instagram) en Granada. Cada mes ves cuánto has invertido, cuántos te han llamado o escrito y cuánto te ha costado cada cliente.</p>
   <div class="cta-row" style="margin-top:22px;">
     <a class="btn btn-accent btn-cta" href="contacto.html">Quiero anunciarme</a>
-    <a class="btn btn-ghost" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20la%20publicidad%20en%20Google%20y%20Meta" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <a class="btn btn-ghost" href="https://wa.me/34656354855?text=Hola%2C%20me%20interesa%20la%20publicidad%20en%20Google%20y%20Meta" target="_blank" rel="noopener">Escribir por WhatsApp</a>
   </div>
   <p class="ad-price">Precio según campaña · Sin permanencia</p></div>
   {DASH}</div>
@@ -161,7 +161,7 @@ main = f'''<main>
       <p>En 15 minutos vemos qué te conviene más, Google o Meta, y cuánto costaría.</p>
       <div class="cta-row" style="justify-content:center;">
         <a class="btn btn-accent btn-cta" href="contacto.html">Reservar llamada gratis</a>
-        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#fff;" href="https://wa.me/34620762842" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#fff;" href="https://wa.me/34656354855" target="_blank" rel="noopener">Escribir por WhatsApp</a>
       </div>
     </div>
   </div>

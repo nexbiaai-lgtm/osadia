@@ -314,7 +314,7 @@
         if(email) text += ' Email: ' + email + '.';
         var site = (document.getElementById('bookWeb') || {}).value || '';
         if(site) text += ' Web: ' + site + '.';
-        bookConfirmBtn.setAttribute('href', 'https://wa.me/34620762842?text=' + encodeURIComponent(text));
+        bookConfirmBtn.setAttribute('href', 'https://wa.me/34656354855?text=' + encodeURIComponent(text));
       });
     }
     showBookStep(1);
@@ -842,7 +842,7 @@ var NEXBIA_FORM_URL = 'https://script.google.com/macros/s/AKfycbwBwdnmp4AiEegJpM
       btn.disabled = false; btn.textContent = 'Comprobar mi negocio gratis';
       var msg = 'Hola, quiero la auditoría GEO gratis. Soy ' + name + ', de ' + biz + ' (' + city + ').';
       err.textContent = 'No se ha podido enviar desde aquí. ';
-      var a = document.createElement('a'); a.href = 'https://wa.me/34620762842?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener';
+      var a = document.createElement('a'); a.href = 'https://wa.me/34656354855?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener';
       var b = document.createElement('b'); b.textContent = 'Pídela por WhatsApp →'; a.appendChild(b); err.appendChild(a); err.hidden = false;
     }
     fetch(NEXBIA_FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).then(done).catch(fail);
@@ -970,7 +970,7 @@ var NEXBIA_FORM_URL = 'https://script.google.com/macros/s/AKfycbwBwdnmp4AiEegJpM
       }
       function fail(){
         btn.disabled = false; btn.innerHTML = 'Quiero que me llaméis gratis <span aria-hidden="true">→</span>';
-        err.innerHTML = 'No se ha podido enviar desde aquí. <a href="https://wa.me/34620762842?text=' + encodeURIComponent('Hola, soy ' + nombre + '. Quiero la llamada gratis' + (tema ? ' sobre: ' + tema : '') + '.') + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
+        err.innerHTML = 'No se ha podido enviar desde aquí. <a href="https://wa.me/34656354855?text=' + encodeURIComponent('Hola, soy ' + nombre + '. Quiero la llamada gratis' + (tema ? ' sobre: ' + tema : '') + '.') + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
         err.hidden = false;
       }
       fetch(NEXBIA_FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).then(done).catch(fail);

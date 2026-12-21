@@ -8,7 +8,7 @@ FONT_OLD_2 = 'family=Sora:wght@700;800&family=Inter'
 FONT_NEW = 'family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Sora:wght@800&family=Inter'
 
 TOPBAR_NEW = ('<span class="topbar-claim"><b>Agencia en Granada</b> · ¿Hablamos? '
-              '<a href="tel:+34620762842">620 76 28 42</a></span>')
+              '<a href="tel:+34656354855">656 35 48 55</a></span>')
 FOOT_TAG_OLD = 'Implantamos la IA que atiende, agenda y factura por tu negocio. Granada.'
 FOOT_TAG_NEW = 'Webs, redes sociales y asistentes con IA para negocios de Granada. Trato cercano y precios claros.'
 

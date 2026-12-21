@@ -16,7 +16,7 @@ base=base.replace('@@SLOT@@',slot)
 # 'Cómo empezamos' justo antes del bloque de llamada a la acción
 k=base.find('<div class="o1-cta" data-o1box>'); assert k>0
 base=base[:k]+C+base[k:]
-STICKY='''<nav class="m-sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34620762842">📞 Llamar</a><a class="w" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa" target="_blank" rel="noopener">WhatsApp</a></nav>'''
+STICKY='''<nav class="m-sticky" aria-label="Contacto rápido"><a class="c" href="tel:+34656354855">📞 Llamar</a><a class="w" href="https://wa.me/34656354855?text=Hola%2C%20me%20interesa%20una%20consultor%C3%ADa" target="_blank" rel="noopener">WhatsApp</a></nav>'''
 EXTRA='''<style id="home-v2-m">
 .m-sticky{display:none}
 @media(max-width:640px){

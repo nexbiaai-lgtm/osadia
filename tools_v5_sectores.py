@@ -34,7 +34,7 @@ SHORT = {'laboratorios':'Laboratorios','academias':'Academias','gimnasios':'Gimn
 CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 def panel(x, first):
-    wa = 'https://wa.me/34620762842?text=' + urllib.parse.quote(f"Hola, tengo un negocio del sector {x['n'].lower()} y quiero ver qué podéis automatizar")
+    wa = 'https://wa.me/34656354855?text=' + urllib.parse.quote(f"Hola, tengo un negocio del sector {x['n'].lower()} y quiero ver qué podéis automatizar")
     dol = ''.join(f'<li>{d}</li>' for d in x['dolor'])
     ag = ''.join(f'<div class="sx-agent"><h4>{t}</h4><p>{p}</p></div>' for t, p in x['agentes'])
     ta = ''.join(f'<li>{CHECK}<span>{t}</span></li>' for t in x['tareas'])
@@ -121,7 +121,7 @@ main = f'''<main>
       <p>Si en tu negocio se repiten llamadas, mensajes o papeles, casi seguro que hay algo que automatizar. Cuéntanoslo en 15 minutos.</p>
       <div class="cta-row" style="justify-content:center;">
         <a class="btn btn-accent btn-cta" href="contacto.html">Reservar consultoría gratis</a>
-        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#fff;" href="https://wa.me/34620762842" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#fff;" href="https://wa.me/34656354855" target="_blank" rel="noopener">Escribir por WhatsApp</a>
       </div>
     </div>
   </div>

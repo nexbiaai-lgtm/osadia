@@ -68,7 +68,7 @@ main = f'''<main>
   <p class="lead">Nos encargamos de tu Instagram, TikTok y Facebook: ideas, diseño, vídeos cortos, textos y publicación. Tú solo nos mandas fotos de tu día a día.</p>
   <div class="cta-row" style="margin-top:22px;">
       <a class="btn btn-accent btn-cta" href="contacto.html">Quiero que llevéis mis redes</a>
-      <a class="btn btn-ghost" href="https://wa.me/34620762842?text=Hola%2C%20me%20interesa%20la%20gesti%C3%B3n%20de%20redes%20sociales" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="btn btn-ghost" href="https://wa.me/34656354855?text=Hola%2C%20me%20interesa%20la%20gesti%C3%B3n%20de%20redes%20sociales" target="_blank" rel="noopener">Escribir por WhatsApp</a>
     </div>
   <div class="rs-plat">{''.join(f"<span>{svg}{n}</span>" for n, svg in PLAT)}</div></div></div>
 </div>
@@ -129,7 +129,7 @@ main = f'''<main>
       <p>En 15 minutos vemos cómo están tus redes hoy y qué haríamos. Sin compromiso.</p>
       <div class="cta-row" style="justify-content:center;">
         <a class="btn btn-accent btn-cta" href="contacto.html">Reservar llamada gratis</a>
-        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#fff;" href="https://wa.me/34620762842" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-ghost" style="border-color:rgba(255,255,255,0.35);color:#fff;" href="https://wa.me/34656354855" target="_blank" rel="noopener">Escribir por WhatsApp</a>
       </div>
     </div>
   </div>

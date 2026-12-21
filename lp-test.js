@@ -166,7 +166,7 @@
         '<div class="lt-opts' + (two ? ' two' : '') + '">' + s.o.map(function(o, i){
           var on = answers[s.id] && answers[s.id].t === o.t;
           return '<button type="button" data-opt="' + i + '" aria-pressed="' + !!on + '">' + esc(o.t) + '</button>'; }).join('') + '</div>' +
-        (cur === 0 ? '<p class="or">o llámanos al <a href="tel:+34620762842"><b>620 76 28 42</b></a></p>' : '');
+        (cur === 0 ? '<p class="or">o llámanos al <a href="tel:+34656354855"><b>656 35 48 55</b></a></p>' : '');
     }
     box.innerHTML = h;
     var hd = document.getElementById('lt-h'); if (hd && cur > 0){ hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true }); }
@@ -223,7 +223,7 @@
     }
     function fail(){
       btn.disabled = false; btn.textContent = 'Reservar mi llamada gratis →';
-      err.innerHTML = 'No se ha podido enviar. <a href="https://wa.me/34620762842?text=' + encodeURIComponent('Hola, soy ' + name + (biz ? ' (' + biz + ')' : '') + '. He hecho el test de la web y quiero la llamada gratis. Mi teléfono: ' + tel) + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
+      err.innerHTML = 'No se ha podido enviar. <a href="https://wa.me/34656354855?text=' + encodeURIComponent('Hola, soy ' + name + (biz ? ' (' + biz + ')' : '') + '. He hecho el test de la web y quiero la llamada gratis. Mi teléfono: ' + tel) + '" target="_blank" rel="noopener"><b>Escríbenos por WhatsApp →</b></a>';
       err.hidden = false;
     }
     fetch(FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) }).then(go).catch(fail);
