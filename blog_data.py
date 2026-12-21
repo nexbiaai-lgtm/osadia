@@ -50,6 +50,7 @@ FACTS = [
     ('En Google Ads, la media de clics por cada 100 veces que sale un anuncio de búsqueda es de 6,6.', 'WordStream by LocaliQ 2026'),
     ('Cuando Google muestra un resumen con IA, el primer resultado recibe un 58 % menos de clics.', 'Ahrefs 2026'),
     ('El 40 % de los españoles prevé usar asistentes de IA para sus compras de Navidad y Reyes (el 29 % el año pasado).', 'KPMG y Appinio 2026'),
+    ('El 87 % de los usuarios de redes en España ve imprescindible que se etiquete el contenido hecho con IA.', 'IAB Spain 2026'),
 ]
 
 L = lambda url, txt: f'<a href="{url}" target="_blank" rel="noopener">{txt}</a>'
@@ -88,6 +89,13 @@ S_FEATURED_ACT2 = 'https://ppc.land/googles-search-app-pins-its-own-contact-bann
 S_GA_IP27 = 'https://ppc.land/google-ads-gets-european-visitor-ip-addresses-from-analytics-in-2027/'
 S_AI_MATCH = 'https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/'
 S_PMAX_IMG = 'https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in'
+
+S_TC_IGIA = 'https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/'
+S_META_IA = 'https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/'
+S_META_ADSIA = 'https://about.fb.com/news/2025/02/gen-ai-transparency-metas-ads-products/'
+S_IAB_RRSS26 = 'https://iabspain.es/iab-spain-presenta-estudio-rrss-2026/'
+S_CE_ART50 = 'https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act'
+S_ART50 = 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50'
 
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
@@ -396,4 +404,59 @@ NEW_POSTS = [
 ''',
   faq=[('¿Qué son las acciones destacadas de Google Ads?', 'Una barra de Google que aparece encima de tu web cuando alguien llega desde un anuncio en la app de Google, con un botón para llamar, escribir por WhatsApp o rellenar un formulario. Está en beta y se puede desactivar en la configuración de la cuenta.'),
        ('¿Qué cambia en Google Ads el 1 de febrero de 2027?', 'Google Ads podrá usar las direcciones IP que recoge Google Analytics de visitantes europeos para medir y personalizar anuncios, así que el aviso de cookies debe explicarlo y el consentimiento debe pedirse antes de cargar las etiquetas.')]),
+ dict(slug='blog-etiqueta-ia-instagram-negocios', date='2026-12-21', min=5, section='Redes sociales', word='Hecho con IA',
+  title='Etiqueta de IA en Instagram: qué cambia para tu negocio si publicas fotos hechas con IA',
+  desc='Instagram y Facebook dejan de recomendar contenido realista hecho con IA si no lleva etiqueta. Qué marcar, qué no y qué pide la norma europea.',
+  keywords='etiqueta de IA en Instagram negocios',
+  lead='Desde el 2 de diciembre, una foto realista creada con IA y publicada sin avisar puede dejar de llegar a gente nueva en Instagram y Facebook. Si usas IA para tus publicaciones, te contamos qué hay que etiquetar, qué puedes publicar como siempre y qué dice la ley europea.',
+  body=f'''
+<h2>Qué ha cambiado en Instagram y Facebook</h2>
+<p>Meta actualizó el 2 de diciembre sus normas sobre contenido hecho con IA. Las imágenes y los vídeos que parecen reales, y los audios que suenan como una voz auténtica, quedan fuera de las recomendaciones si no llevan etiqueta. En algunos casos la medida alcanza al perfil entero ({L(S_META_IA, 'Meta')}).</p>
+<p>Las recomendaciones son la vía por la que te descubre quien todavía no te sigue. Para un negocio que quiere clientes nuevos, perderlas duele bastante. Estos son los detalles que ha recogido {L(S_TC_IGIA, 'TechCrunch')}:</p>
+<ul>
+<li><strong>Etiquetar no penaliza.</strong> Según Meta, la etiqueta es informativa y no reduce el alcance.</li>
+<li><strong>Repetir sale caro.</strong> Los perfiles que publican a menudo contenido de este tipo sin avisar dejan de aparecer en recomendaciones.</li>
+<li><strong>Te avisan.</strong> Instagram notifica al autor cuando una publicación puede quedar excluida, y también advierte antes de publicar si el archivo lleva señales técnicas de IA.</li>
+<li><strong>Se puede arreglar.</strong> Basta con añadir la etiqueta o pedir una revisión si crees que se han equivocado.</li>
+</ul>
+
+<h2>Lo que piensan tus clientes</h2>
+<div class="data-grid"><div><b>87 %</b><span>de los usuarios de redes en España ve imprescindible etiquetar el contenido generado con IA</span></div><div><b>2 dic 2026</b><span>Meta anuncia los límites de alcance para lo que no se etiqueta</span></div><div><b>2 ago 2026</b><span>empieza a aplicarse la obligación europea de transparencia</span></div></div>
+<p>El primer dato es del {L(S_IAB_RRSS26, 'Estudio de Redes Sociales 2026 de IAB Spain')}. Dicho de otra forma: casi nueve de cada diez personas que ven tus publicaciones esperan que se lo digas.</p>
+
+<h2>Qué tienes que etiquetar y qué no</h2>
+<p>La regla de Instagram es sencilla: si alguien puede confundirlo con una foto o un vídeo auténtico, lleva etiqueta. Los dibujos, el arte digital y los retoques pequeños se libran. Llevado al día a día de un negocio, nosotros lo aplicaríamos así:</p>
+<ol class="facts">
+<li><strong>Etiqueta:</strong> un plato que nunca se cocinó, un salón «reformado» que solo existe en la pantalla o una clienta sonriente que no es una persona real.</li>
+<li><strong>Etiqueta:</strong> un vídeo realista de tu local generado con IA o una voz clonada que lee el guion.</li>
+<li><strong>Sin etiqueta:</strong> una foto tuya con más luz, mejor recorte o el color corregido.</li>
+<li><strong>Sin etiqueta:</strong> una ilustración, un cartel con dibujos o un personaje animado que nadie tomaría por real.</li>
+<li><strong>En la duda, etiqueta.</strong> Ponerla no te resta alcance y olvidarla sí puede hacerlo.</li>
+</ol>
+
+<h2>La ley europea también lo pide</h2>
+<p>Al margen de lo que decida Instagram, el artículo 50 del Reglamento europeo de IA obliga a avisar cuando se publica una ultrasuplantación (deepfake): imagen, audio o vídeo creado o manipulado con IA que se parece a personas, objetos o lugares y podría pasar por auténtico. El aviso debe ser claro y verse, como tarde, la primera vez que alguien se encuentra con ese contenido ({L(S_ART50, 'texto del artículo 50')}).</p>
+<p>La {L(S_CE_ART50, 'Comisión Europea')} aclara varios puntos que afectan a un negocio pequeño:</p>
+<ul>
+<li>La obligación se aplica desde el 2 de agosto de 2026 y alcanza a empresas y autónomos que usan IA en su actividad.</li>
+<li>La marca invisible que añade la herramienta de IA no basta. El aviso tiene que poder verse u oírse sin hacer nada especial.</li>
+<li>Lo generado antes de esa fecha no hay que etiquetarlo a posteriori, aunque se recomienda.</li>
+<li>Las multas pueden llegar a 15 millones de euros o al 3 % de la facturación mundial, y en las pymes se puede tener en cuenta la proporcionalidad.</li>
+</ul>
+<p>Esto es información general. Si tienes un caso dudoso, consúltalo con un abogado.</p>
+
+<h2>¿Y los anuncios?</h2>
+<p>La novedad de diciembre habla del contenido orgánico, el que publicas sin pagar. En los anuncios, Meta ya pone una etiqueta a los que se crean o cambian mucho con sus propias herramientas de IA. Desde junio también detecta los hechos con herramientas de otras empresas y lo indica en el apartado de información del anuncio ({L(S_META_ADSIA, 'Meta')}).</p>
+
+<h2>Qué hacer esta semana</h2>
+<ul>
+<li>Repasa tus últimas publicaciones y añade la etiqueta a las que tengan imágenes realistas hechas con IA.</li>
+<li>Mira si tienes avisos pendientes de Instagram sobre alguna de ellas.</li>
+<li>Pregunta a quien te lleva las redes qué piezas hace con IA y cómo las marca.</li>
+<li>Guarda la IA para ideas, guiones, fondos ilustrados y montaje, y enseña con cámara lo que vendes: tu local, tu equipo y tus trabajos terminados.</li>
+</ul>
+<p>Si quieres unas redes con guiones propios, vídeos de verdad y la IA usada con cabeza, echa un vistazo a nuestro servicio de <a href="redes-sociales.html">redes sociales</a>.</p>
+''',
+  faq=[('¿Poner la etiqueta de IA en Instagram reduce el alcance?', 'Según Meta, no: la etiqueta es informativa y no afecta a la distribución. Lo que limita el alcance es publicar contenido realista hecho con IA sin etiquetarlo, porque deja de poder recomendarse a gente que no te sigue.'),
+       ('¿Tengo que etiquetar una foto retocada con IA?', 'Instagram no lo exige si el retoque es pequeño. Si la imagen se ha creado con IA y puede confundirse con una foto auténtica, sí necesita la etiqueta.')]),
 ]
