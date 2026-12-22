@@ -1,8 +1,8 @@
 /* Crecemia — banner de cookies + etiqueta de Google Ads (Consent Mode v2, modo básico) + Microsoft Clarity
    Ni la etiqueta de Google ni Clarity se cargan hasta que el visitante pulsa «Aceptar».
    Conversión «Contacto»: solo cuando el formulario de reserva o el de auditoría GEO se envían bien.
-   Desde dic. 2026 también cuentan los clics en «Llamar» (tel:) y «WhatsApp» (wa.me), con etiqueta llamada / whatsapp,
-   y se mandan como evento a Clarity para verlos aunque no haya conversión. */
+   Los clics en «Llamar» (tel:) y «WhatsApp» (wa.me) NO cuentan como conversión (un toque no es un contacto real):
+   se miden como evento en Clarity (contacto-llamada / contacto-whatsapp) y como evento contacto_click de la etiqueta de Google. */
 (function(){
   var TAG_ID = 'GTM-N9B7QQNZ';
   var ADS_ID = 'AW-18571290832';
@@ -123,7 +123,6 @@
     var where = a.getAttribute('data-contact') ? 'barra-movil' : 'pagina';
     try { if (typeof window.clarity === 'function') { window.clarity('event', 'contacto-' + kind); window.clarity('set', 'contacto', kind + '-' + where); } } catch(x) {}
     try { if (loaded && typeof window.gtag === 'function') window.gtag('event', 'contacto_click', { metodo: kind, ubicacion: where, pagina: location.pathname }); } catch(x) {}
-    conversion(kind);
   }, true);
 
   function init(){
