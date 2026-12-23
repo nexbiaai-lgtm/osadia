@@ -113,5 +113,6 @@ v.addEventListener('ended',function(){ev('lp-video-fin');if(v.muted){b.hidden=fa
 v.addEventListener('click',function(){if(v.muted){b.click()}else if(v.paused){v.play()}else{v.pause()}});
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(!x.isIntersecting&&!v.paused&&v.muted)v.pause();else if(x.isIntersecting&&v.paused&&v.muted&&!v.ended)v.play().catch(function(){})})},{threshold:.25}).observe(v)}
 })();</script>
+<script src="navidad.js?v=1" defer></script>
 </body>
 </html>
