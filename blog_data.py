@@ -51,6 +51,7 @@ FACTS = [
     ('Cuando Google muestra un resumen con IA, el primer resultado recibe un 58 % menos de clics.', 'Ahrefs 2026'),
     ('El 40 % de los españoles prevé usar asistentes de IA para sus compras de Navidad y Reyes (el 29 % el año pasado).', 'KPMG y Appinio 2026'),
     ('El 87 % de los usuarios de redes en España ve imprescindible que se etiquete el contenido hecho con IA.', 'IAB Spain 2026'),
+    ('Google ha programado tres actualizaciones principales de su buscador en tres meses: noviembre, diciembre y enero.', 'Search Engine Roundtable y PPC Land'),
 ]
 
 L = lambda url, txt: f'<a href="{url}" target="_blank" rel="noopener">{txt}</a>'
@@ -96,6 +97,12 @@ S_META_ADSIA = 'https://about.fb.com/news/2025/02/gen-ai-transparency-metas-ads-
 S_IAB_RRSS26 = 'https://iabspain.es/iab-spain-presenta-estudio-rrss-2026/'
 S_CE_ART50 = 'https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act'
 S_ART50 = 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50'
+
+S_SEL_CORE_DIC26 = 'https://searchengineland.com/google-december-2026-core-update-rollout-is-now-complete-504537'
+S_SER_CORE_DIC26 = 'https://www.seroundtable.com/google-december-2026-core-update-done-42784.html'
+S_SER_PRE_DIC26 = 'https://www.seroundtable.com/google-december-2026-core-update-42615.html'
+S_PPC_CORE_ENE27 = 'https://ppc.land/google-schedules-a-third-core-update-in-three-months-this-time-on-freshness/'
+S_G_CORE_DOC = 'https://developers.google.com/search/updates/core-updates'
 
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
@@ -459,4 +466,51 @@ NEW_POSTS = [
 ''',
   faq=[('¿Poner la etiqueta de IA en Instagram reduce el alcance?', 'Según Meta, no: la etiqueta es informativa y no afecta a la distribución. Lo que limita el alcance es publicar contenido realista hecho con IA sin etiquetarlo, porque deja de poder recomendarse a gente que no te sigue.'),
        ('¿Tengo que etiquetar una foto retocada con IA?', 'Instagram no lo exige si el retoque es pequeño. Si la imagen se ha creado con IA y puede confundirse con una foto auténtica, sí necesita la etiqueta.')]),
+ dict(slug='blog-actualizacion-google-diciembre-2026', date='2026-12-28', min=5, section='SEO y GEO', word='Google cambia',
+  title='Actualización de Google de diciembre de 2026: qué hacer si tu web ha bajado y qué llega en enero',
+  desc='Google terminó el 18 de diciembre su actualización principal y ya anuncia otra para enero. Cómo revisar si te ha afectado y qué preparar en tu web.',
+  keywords='actualización de Google diciembre 2026 core update pequeño negocio',
+  lead='Si en las últimas semanas has notado que tu web aparece más arriba o más abajo en Google, puede que no sea casualidad. Google ha terminado una de sus grandes actualizaciones y ya ha avisado de la siguiente, prevista para enero. Te contamos qué ha cambiado, cómo comprobar si te ha tocado y qué tareas merece la pena hacer antes de que llegue la próxima.',
+  body=f'''
+<h2>Qué ha pasado en Google este diciembre</h2>
+<p>Varias veces al año Google retoca a fondo la forma en que ordena los resultados. Lo llama core update o actualización principal, y suele mover posiciones en webs de todos los sectores. La de diciembre empezó el día 2 y quedó completada el 18, tras 16 días de despliegue ({L(S_SEL_CORE_DIC26, 'Search Engine Land')}).</p>
+<div class="data-grid"><div><b>2 dic</b><span>empieza el despliegue de la actualización principal</span></div><div><b>8-9 dic</b><span>Google lanza además una actualización contra el spam</span></div><div><b>18 dic</b><span>la actualización de diciembre queda completada</span></div><div><b>Enero 2027</b><span>llega otra actualización principal, ya anunciada</span></div></div>
+<p>En el mismo periodo, entre el 8 y el 9 de diciembre, Google sacó también una actualización contra el spam, y las herramientas que miden los cambios de posiciones registraron bastante movimiento a partir del día 11 ({L(S_SER_CORE_DIC26, 'Search Engine Roundtable')}). Llega muy seguida de la anterior, que se desplegó del 10 al 24 de noviembre.</p>
+
+<h2>En qué se fija esta vez</h2>
+<p>Lo nuevo es que Google avisó con antelación. El 24 de noviembre publicó en su panel de estado que en diciembre llegaría una actualización centrada en dos cosas ({L(S_SER_PRE_DIC26, 'Search Engine Roundtable')}):</p>
+<ul>
+<li><strong>Preguntas largas y complejas.</strong> Mejorar cómo entiende y ordena el contenido cuando alguien escribe una búsqueda detallada, del estilo de las que hacemos ya a los asistentes de IA.</li>
+<li><strong>Resultados personalizados.</strong> Afinar lo que ve cada usuario que tiene activada la personalización.</li>
+</ul>
+<p>Afecta a todos los idiomas y países donde funciona el buscador, así que también a las búsquedas en español desde Granada o cualquier otro punto de España.</p>
+
+<h2>Cómo saber si a tu web le ha afectado</h2>
+<p>Google recomienda no sacar conclusiones con prisa. Su guía para propietarios de webs da estos pasos ({L(S_G_CORE_DOC, 'Google Search Central')}):</p>
+<ol class="facts">
+<li><strong>Espera una semana entera</strong> desde que termina la actualización. En este caso, mira los datos a partir del 26 de diciembre.</li>
+<li><strong>Compara en Search Console</strong> la semana posterior con la semana anterior al 2 de diciembre, revisando tus páginas y búsquedas principales.</li>
+<li><strong>Si la bajada es pequeña</strong>, por ejemplo de la posición 2 a la 4, no hace falta tocar nada drástico ni cambiar páginas que ya funcionan.</li>
+<li><strong>Si la caída es grande y se mantiene</strong>, toca revisar la web entera con calma, mejor con la opinión de alguien de fuera, y empezar por las páginas que más han bajado.</li>
+</ol>
+<p>Ten en cuenta las fechas. Entre Navidad y Reyes cambia mucho lo que busca la gente, y una tienda de regalos o un restaurante pueden ver subidas y bajadas que no tienen nada que ver con Google.</p>
+
+<h2>Lo que llega en enero: contenido actualizado</h2>
+<p>El 16 de diciembre, con la de diciembre aún en marcha, Google anunció otra actualización principal para enero de 2027. No ha dado día. Según el aviso, mejorará cómo evalúa el contenido teniendo en cuenta, entre otras cosas, lo reciente que es, sobre todo en las preguntas largas y complejas ({L(S_PPC_CORE_ENE27, 'PPC Land')}).</p>
+<p>Google no ha explicado qué entiende por contenido reciente. Para un negocio pequeño lo razonable es asegurarse de que lo que dice su web sigue siendo verdad:</p>
+<ul>
+<li>Horarios de 2027, incluidos festivos y cierres por vacaciones.</li>
+<li>Precios y tarifas que hayan cambiado con el año nuevo.</li>
+<li>Servicios que ya no ofreces y novedades que aún no aparecen en la web.</li>
+<li>Fechas viejas en títulos como «guía 2025» o «ofertas de verano».</li>
+<li>Los mismos datos en tu ficha de Google Business Profile, para que web y ficha coincidan.</li>
+</ul>
+<p>Cambiar la fecha de una página sin tocar su contenido no sirve de mucho. Google insiste en que lo que funciona son las mejoras reales pensadas para las personas y desaconseja los arreglos rápidos ({L(S_G_CORE_DOC, 'Google Search Central')}).</p>
+
+<h2>Antes de que empiece: guarda tus datos</h2>
+<p>Exporta ahora desde Search Console los clics, las impresiones y las páginas más visitadas de diciembre. Cuando Google anuncie que la actualización de enero ha terminado, tendrás con qué comparar y sabrás si los cambios vienen del algoritmo o de la temporada.</p>
+<p>Si prefieres que alguien revise tu web, tus datos de Search Console y tu ficha de Google antes de enero, cuéntanoslo en nuestro servicio de <a href="seo.html">SEO y GEO</a>.</p>
+''',
+  faq=[('¿Cuándo terminó la actualización de Google de diciembre de 2026?', 'Empezó el 2 de diciembre y quedó completada el 18 de diciembre de 2026. Google recomienda esperar al menos una semana después antes de analizar los datos en Search Console.'),
+       ('¿Qué cambia en la actualización de Google de enero de 2027?', 'Google ha anunciado que mejorará cómo evalúa el contenido, teniendo en cuenta también lo reciente que es, sobre todo en preguntas largas y complejas. No ha dado fecha concreta ni más detalles.')]),
 ]
