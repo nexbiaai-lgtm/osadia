@@ -2268,3 +2268,18 @@ main > section.fse-sec{padding:56px 0;background:#fff;border-top:1px solid #EEE7
 @keyframes hvP{0%,100%{box-shadow:0 0 0 0 rgba(122,79,209,0)}50%{box-shadow:0 0 0 10px rgba(122,79,209,.28)}}
 @media (max-width:700px){.hv{border-radius:16px;margin:0 auto 20px}.hv-snd{top:8px;right:8px;padding:8px 12px;min-height:40px;font-size:.85rem}.hv-snd svg{width:18px;height:18px}.hv-snd:not([hidden])~.hv-cue.on{top:56px}.hv-cue{font-size:.9rem}}
 @media (prefers-reduced-motion:reduce){.hv-cue span,.hv-pulse{animation:none}}
+
+/* Móvil (portada): formulario corto — primero nombre y teléfono; el tema, opcional y después de enviar */
+@media (max-width:700px){
+  .qf-hero .qf-mob:not(.qf-done) .qf-q,
+  .qf-hero .qf-mob:not(.qf-done) .qf-hint,
+  .qf-hero .qf-mob:not(.qf-done) .qf-chips,
+  .qf-hero .qf-mob .qf-steps{display:none}
+  .qf-hero .qf-mob:not(.qf-done) .qf-fields{display:grid;grid-template-columns:1fr;margin-top:6px;padding-top:0;border-top:0}
+  .qf-hero .qf-mob.qf-ask .qf-q{display:block;font-size:1.05rem;margin-top:12px}
+  .qf-hero .qf-mob.qf-ask .qf-chips{display:grid}
+  .qf-hero .qf-mob.qf-asked .qf-chips{display:none}
+  a.hv-go{display:flex}
+}
+.hv-go{display:none;width:100%;box-sizing:border-box;align-items:center;justify-content:center;gap:8px;margin:-8px auto 16px;max-width:880px;min-height:52px;border-radius:14px;background:#4B3AA6;color:#fff;font:800 1.02rem Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 12px 28px -12px rgba(75,58,166,.6)}
+.hv-go:focus-visible{outline:3px solid #C6A9FF;outline-offset:3px}

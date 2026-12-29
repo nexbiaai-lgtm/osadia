@@ -945,8 +945,22 @@ var NEXBIA_FORM_URL = 'https://script.google.com/macros/s/AKfycbwBwdnmp4AiEegJpM
   }
   function wire(form){
     var tema = '';
+    var sentData = null;
+    var mob = !!(form.closest('.qf-hero') && window.matchMedia && window.matchMedia('(max-width:700px)').matches);
+    if (mob) form.classList.add('qf-mob');
     form.querySelectorAll('.qf-chip').forEach(function(c){
       c.addEventListener('click', function(){
+        if (sentData) {
+          // Móvil: el tema se elige después de enviar (opcional) y se manda como complemento
+          form.querySelectorAll('.qf-chip').forEach(function(o){ o.setAttribute('aria-pressed', 'false'); o.disabled = true; });
+          c.setAttribute('aria-pressed', 'true');
+          var extra = {}; for (var k in sentData) extra[k] = sentData[k];
+          extra.tipo = 'Llamada rápida · tema'; extra.servicio = c.getAttribute('data-t');
+          fetch(NEXBIA_FORM_URL, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(extra) }).catch(function(){});
+          var q = form.querySelector('.qf-q'); if (q) q.textContent = 'Anotado ✓ Te llamamos con ideas sobre eso.';
+          form.classList.add('qf-asked');
+          return;
+        }
         form.querySelectorAll('.qf-chip').forEach(function(o){ o.setAttribute('aria-pressed', 'false'); });
         c.setAttribute('aria-pressed', 'true'); tema = c.getAttribute('data-t');
         form.classList.add('qf-open');
@@ -966,6 +980,10 @@ var NEXBIA_FORM_URL = 'https://script.google.com/macros/s/AKfycbwBwdnmp4AiEegJpM
       var data = { tipo: 'Llamada rápida', nombre: nombre, empresa: '', contacto: tel, email: '', sitio: '', dia: '', franja: '', servicio: tema || 'Sin elegir', pagina: location.pathname.split('/').pop() || 'index.html', url_trap: form.querySelector('[name=url_trap]').value };
       function done(){
         form.classList.add('qf-done'); ok.hidden = false; btn.textContent = 'Enviado ✓';
+        if (mob && !tema) {
+          sentData = data; form.classList.add('qf-ask');
+          var q = form.querySelector('.qf-q'); if (q) q.textContent = '¿Sobre qué quieres que hablemos? (opcional)';
+        }
         if (typeof window.nexbiaConversion === 'function') window.nexbiaConversion('llamada-rapida');
       }
       function fail(){
