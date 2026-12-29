@@ -71,7 +71,27 @@
  .optA{grid-template-columns:1fr 1fr}.optB{grid-template-columns:1fr}.optC{grid-template-columns:1fr}
  .demo{padding:24px}.demo h3{font-size:1.3rem}.optA .pc{padding:16px 10px}.optA .pc b{font-size:1.05rem}.optA .pc span{font-size:.8rem}
 }
-</style></head>
+</style><style>
+.sg-calc .o1-card.c2{display:grid!important;grid-template-columns:1.15fr 1fr;gap:28px;align-items:stretch;text-align:left}
+.c2 h2{margin:6px 0 4px!important;max-width:none!important;margin-inline:0!important}
+.c2 .c2-sub{margin:0 0 14px!important;color:#EDE6FF!important}
+.c2>*{min-width:0}
+.c2-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;margin:0 0 14px;color:#fff;font-weight:600;font-size:.95rem}
+.c2-row em{font-style:normal;font-weight:500;color:#D8CCFF;font-size:.85rem}
+.c2-row output{font:800 1.05rem Sora,Inter,sans-serif;background:#fff;color:#4B3AA6;border-radius:10px;padding:4px 10px;min-width:64px;text-align:center}
+.c2-row input{grid-column:1/-1;width:100%;accent-color:#B8F5D0;height:28px;cursor:pointer}
+.c2-r{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.c2-k{margin:0!important;color:#EDE6FF!important;font-weight:700}
+.c2-total{font:800 clamp(2.4rem,6vw,3.4rem)/1.05 Sora,Inter,sans-serif;color:#B8F5D0}
+.c2-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.c2-list b{white-space:nowrap}
+.c2-list li{display:flex;justify-content:space-between;gap:10px;color:#fff;font-size:.92rem;border-top:1px dashed rgba(255,255,255,.25);padding-top:6px}
+.c2-go{white-space:normal!important;line-height:1.2;padding:14px 16px!important;background:#B8F5D0!important;color:#0B3B22!important;border:0;text-align:center;justify-content:center;margin-top:6px;font-weight:800}
+.c2 small{color:#EDE6FF;font-size:.85rem;line-height:1.4}.c2 small b{color:#fff}
+.c2 .c2-note{font-size:.75rem;opacity:.8}
+@media(max-width:860px){.sg-calc .o1-card.c2{grid-template-columns:minmax(0,1fr);gap:18px}.c2-r{padding:18px}}
+</style>
+</head>
 <body class="intro-active">
 <div id="intro-loader" aria-hidden="true">
   <div class="intro-logo"><svg viewBox="0 0 120 120"><g transform="skewX(-10)"><rect x="20" y="64" width="22" height="36" rx="11" fill="#4B3AA6"/><rect x="49" y="38" width="22" height="62" rx="11" fill="#7A4FD1"/><rect x="78" y="12" width="22" height="88" rx="11" fill="#C6A9FF"/></g></svg><span>Crecemia</span></div>
@@ -168,15 +188,24 @@
   <div class="wrap o1-wrap">
     <div class="sg-head"><h2>Elige por dónde empezar</h2></div><div class="sg-grid"><a class="sg-card" href="chatbots.html"><span class="sg-svc">Chatbots</span><h3>Mientras tardas en contestar, tu cliente ya ha escrito a otro</h3><p>Nuestro chatbot responde WhatsApp, Instagram y tu web al momento, también de noche.</p><span class="sg-foot"><b>Responde 24/7</b><span>Ver cómo funciona →</span></span></a><a class="sg-card" href="voz.html"><span class="sg-svc">Asistentes de voz</span><h3>Cada llamada que no coges es un cliente para tu competencia</h3><p>Una recepcionista con IA coge el teléfono en tu número de siempre y te pasa el resumen.</p><span class="sg-foot"><b>Prueba la demo</b><span>Ver cómo funciona →</span></span></a><a class="sg-card" href="web.html"><span class="sg-svc">Desarrollo web</span><h3>Tienes web, pero las citas siguen llegando por teléfono</h3><p>Tu web reserva sola: el cliente elige hueco y te llega a la agenda y a WhatsApp.</p><span class="sg-foot"><b>Precio cerrado</b><span>Ver cómo funciona →</span></span></a><a class="sg-card" href="automatizaciones.html"><span class="sg-svc">Automatizaciones</span><h3>Pagas horas de trabajo por copiar datos de un sitio a otro</h3><p>Conectamos tus programas para que facturas, recordatorios y datos se muevan solos.</p><span class="sg-foot"><b>Precio cerrado</b><span>Ver cómo funciona →</span></span></a><a class="sg-card" href="seo.html"><span class="sg-svc">SEO y GEO</span><h3>Si no te encuentran en Google ni te recomienda ChatGPT, eligen a otro</h3><p>Te posicionamos en Google y en la IA para que te encuentren cuando buscan lo que ofreces.</p><span class="sg-foot"><b>Auditoría GEO gratis</b><span>Ver cómo funciona →</span></span></a><a class="sg-card" href="redes-sociales.html"><span class="sg-svc">Redes sociales</span><h3>Publicas cuando te acuerdas y nadie te escribe</h3><p>Llevamos tu Instagram, TikTok y Facebook: ideas, diseño, vídeos y publicaciones cada semana.</p><span class="sg-foot"><b>Plan mensual</b><span>Ver cómo funciona →</span></span></a><a class="sg-card" href="publicidad-online.html"><span class="sg-svc">Publicidad online</span><h3>Pagas anuncios y no sabes qué te traen</h3><p>Campañas en Google y en Instagram y Facebook, midiendo cuántos te llaman o escriben y cuánto te cuesta cada cliente.</p><span class="sg-foot"><b>Según campaña</b><span>Ver cómo funciona →</span></span></a><div class="sg-calc o1-final" id="calculadora">
         
-        <div class="o1-card">
-          <span class="o1-svc">La cuenta</span>
-          <h2>Son 18 horas a la semana. ¿Cuánto vale tu hora?</h2>
-          <div class="o1-calc">
-            <label for="o1Rate">Tu hora vale</label>
-            <span class="o1-calc-in"><input id="o1Rate" type="number" inputmode="numeric" min="5" max="500" step="1" value="25"> €</span>
+        <div class="o1-card c2">
+          <div class="c2-l">
+            <span class="o1-svc">La cuenta</span>
+            <h2>¿Cuánto te está costando no tenerlo?</h2>
+            <p class="c2-sub">Mueve las barras con los datos de tu negocio.</p>
+            <label class="c2-row"><span>Llamadas y WhatsApps que no contestas a tiempo <em>(a la semana)</em></span><output id="c2oPerd">5</output><input type="range" id="c2Perd" min="0" max="40" step="1" value="5"></label>
+            <label class="c2-row"><span>Lo que te deja un cliente nuevo</span><output id="c2oTicket">60 €</output><input type="range" id="c2Ticket" min="10" max="1000" step="10" value="60"></label>
+            <label class="c2-row"><span>Horas a la semana en tareas repetitivas <em>(citas, respuestas, papeleo)</em></span><output id="c2oHoras">6 h</output><input type="range" id="c2Horas" min="0" max="30" step="1" value="6"></label>
+            <label class="c2-row"><span>Lo que vale tu hora</span><output id="c2oHora">20 €</output><input type="range" id="c2Hora" min="5" max="100" step="5" value="20"></label>
           </div>
-          <p class="o1-calc-out" aria-live="polite"><b id="o1Month">1.800 €</b> al mes se te van en tareas que podemos hacer nosotros.</p>
-          <small>Cálculo orientativo: 18 h a la semana × 4 semanas, para una pyme que atiende a muchos clientes.</small>
+          <div class="c2-r" aria-live="polite">
+            <p class="c2-k">Cada mes estás dejando escapar</p>
+            <b class="c2-total" id="c2Total">—</b>
+            <ul class="c2-list"><li><span>Clientes que se van con otro</span><b id="c2Cli">—</b></li><li><span>Tu tiempo en tareas repetitivas</span><b id="c2Tiempo">—</b></li></ul>
+            <a class="btn btn-lg c2-go" href="#hvForm" id="c2Go">Quiero recuperarlo: llamada gratis</a>
+            <small>Te decimos qué automatizar primero y te damos un <b>precio cerrado</b>. Sin permanencia.</small>
+            <small class="c2-note">Cálculo orientativo: suponemos que 1 de cada 3 mensajes sin contestar habría sido cliente.</small>
+          </div>
         </div>
       </div></div>
     <div class="slot sg-steps"><div class="sg-head"><h2>Empezar es fácil</h2></div><div class="optC">
@@ -359,5 +388,12 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forE
 })();</script>
 <script src="navidad.js?v=1" defer></script>
 <script>(function(){var g=document.getElementById('hvGo');if(!g)return;g.addEventListener('click',function(e){var f=document.getElementById('hvForm');if(!f)return;e.preventDefault();f.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){var n=f.querySelector('[name=nombre]');if(n)n.focus({preventScroll:true})},500);try{if(typeof window.clarity==='function')window.clarity('event','cta-bajo-video')}catch(x){}});})();</script>
+<script>(function(){var ids=['c2Perd','c2Ticket','c2Horas','c2Hora'],el={};for(var k=0;k<ids.length;k++){el[ids[k]]=document.getElementById(ids[k]);if(!el[ids[k]])return}
+function f(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €'}
+function upd(){var p=+el.c2Perd.value,t=+el.c2Ticket.value,h=+el.c2Horas.value,v=+el.c2Hora.value,W=4.3;
+var cli=p*W*(1/3)*t,tie=h*W*v;document.getElementById('c2oPerd').textContent=p;document.getElementById('c2oTicket').textContent=f(t);document.getElementById('c2oHoras').textContent=h+' h';document.getElementById('c2oHora').textContent=f(v);
+document.getElementById('c2Cli').textContent=f(cli);document.getElementById('c2Tiempo').textContent=f(tie);document.getElementById('c2Total').textContent=f(cli+tie)}
+var used=false;ids.forEach(function(i){el[i].addEventListener('input',function(){upd();if(!used){used=true;try{if(typeof window.clarity==='function')window.clarity('event','calculadora-uso')}catch(x){}}})});upd();
+var g=document.getElementById('c2Go');if(g)g.addEventListener('click',function(e){var f=document.getElementById('hvForm');if(!f)return;e.preventDefault();f.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){var n=f.querySelector('[name=nombre]');if(n)n.focus({preventScroll:true})},500);try{if(typeof window.clarity==='function')window.clarity('event','calculadora-cta')}catch(x){}})})();</script>
 </body>
 </html>
