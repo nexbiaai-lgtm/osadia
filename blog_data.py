@@ -52,6 +52,7 @@ FACTS = [
     ('El 40 % de los españoles prevé usar asistentes de IA para sus compras de Navidad y Reyes (el 29 % el año pasado).', 'KPMG y Appinio 2026'),
     ('El 87 % de los usuarios de redes en España ve imprescindible que se etiquete el contenido hecho con IA.', 'IAB Spain 2026'),
     ('Google ha programado tres actualizaciones principales de su buscador en tres meses: noviembre, diciembre y enero.', 'Search Engine Roundtable y PPC Land'),
+    ('Entre el 2 y el 10 de enero las compras online de regalos en España se sitúan entre un 12 % y un 15 % por encima de la media del año.', 'Udora y Admitad 2026'),
 ]
 
 L = lambda url, txt: f'<a href="{url}" target="_blank" rel="noopener">{txt}</a>'
@@ -103,6 +104,14 @@ S_SER_CORE_DIC26 = 'https://www.seroundtable.com/google-december-2026-core-updat
 S_SER_PRE_DIC26 = 'https://www.seroundtable.com/google-december-2026-core-update-42615.html'
 S_PPC_CORE_ENE27 = 'https://ppc.land/google-schedules-a-third-core-update-in-three-months-this-time-on-freshness/'
 S_G_CORE_DOC = 'https://developers.google.com/search/updates/core-updates'
+
+S_WEBLOY_REB27 = 'https://ecommerce-news.es/las-promociones-de-navidad-y-black-friday-se-comen-a-las-rebajas-de-enero/'
+S_HIRETAIL_REB27 = 'https://hiretail.es/analisis-y-estudios/las-promociones-de-navidad-y-black-friday-se-comen-a-las-rebajas-de-enero/'
+S_UDORA_REYES27 = 'https://radiolider.com/las-compras-online-de-regalos-creceran-hasta-un-12-en-reyes/'
+S_MERCA2_REB27 = 'https://www.merca2.es/2026/12/27/rebajas-enero-2027-calendario-2591345/'
+S_DEMOCRATA_30D = 'https://www.democrata.es/actualidad/rebajas-de-enero-de-2027-la-regla-de-los-30-dias-que-permite-descubrir-si-un-descuento-es-real/'
+S_CEC_REBAJAS = 'https://portal-cec.consumo.gob.es/sites/default/files/documentos/NI_Rebajas_2025.pdf'
+S_BOE_LOCM = 'https://www.boe.es/buscar/act.php?id=BOE-A-1996-1072'
 
 NEW_POSTS = [
  dict(slug='blog-curiosidades-redes-sociales-espana', date='2026-11-24', min=5, section='Curiosidades', word='¿Sabías que…?',
@@ -513,4 +522,41 @@ NEW_POSTS = [
 ''',
   faq=[('¿Cuándo terminó la actualización de Google de diciembre de 2026?', 'Empezó el 2 de diciembre y quedó completada el 18 de diciembre de 2026. Google recomienda esperar al menos una semana después antes de analizar los datos en Search Console.'),
        ('¿Qué cambia en la actualización de Google de enero de 2027?', 'Google ha anunciado que mejorará cómo evalúa el contenido, teniendo en cuenta también lo reciente que es, sobre todo en preguntas largas y complejas. No ha dado fecha concreta ni más detalles.')]),
+ dict(slug='blog-rebajas-enero-2027-pequeno-comercio', date='2027-01-01', min=5, section='Sectores', word='Rebajas 2027',
+  title='Rebajas de enero 2027 en el pequeño comercio: datos, normas y cómo vender también online',
+  desc='Rebajas de enero 2027: qué se espera gastar, qué dice la norma de los 30 días y cómo preparar tu tienda física y online para vender más sin sustos.',
+  keywords='rebajas de enero 2027 pequeño comercio tienda online precio anterior 30 días',
+  lead='Enero llega con Reyes y rebajas casi pegados, y para una tienda de barrio son dos semanas que pueden salvar el invierno. Este año hay un matiz: parte del gasto se ha ido ya en Black Friday y Navidad. Repasamos los datos más recientes, lo que exige la ley a la hora de anunciar un descuento y unas cuantas tareas sencillas para que tu comercio aproveche el tirón, también en internet.',
+  body=f'''
+<h2>Qué se espera de estas rebajas</h2>
+<p>Los informes publicados en los últimos días dibujan unas rebajas algo distintas a las de hace unos años. Según el Informe de Rebajas 2027 de Webloyalty, Black Friday, Cyber Monday y la campaña navideña se han llevado buena parte de las compras que antes la gente dejaba para enero ({L(S_WEBLOY_REB27, 'Ecommerce News')}). Aun así, quien compre por internet gastará de media 184 € por pedido, según ese mismo estudio.</p>
+<div class="data-grid"><div><b>184 €</b><span>gasto medio previsto por compra online en rebajas</span></div><div><b>38 %</b><span>de los pedidos online irán a electrónica</span></div><div><b>+12-15 %</b><span>compras online del 2 al 10 de enero frente a la media del año</span></div><div><b>68-69 €</b><span>gasto medio por pedido de regalos de Reyes por internet</span></div></div>
+<p>Por categorías, tras la electrónica vienen los viajes, con un 18 % de los pedidos previstos, y el hogar y el jardín, con un 15 %, que adelantan a la belleza ({L(S_HIRETAIL_REB27, 'Hi Retail')}). Si tienes una tienda de moda o de regalo, esto te dice que vas a competir con más cosas por el mismo bolsillo.</p>
+<p>Los días previos a Reyes también cuentan. Con datos de Udora y Admitad, los pedidos online de regalos entre el 2 y el 5 de enero subirán entre un 8 % y un 10 %, y del 2 al 10 de enero las ventas se moverán entre un 12 % y un 15 % por encima de la media anual. Además, casi seis de cada diez pedidos de la campaña anterior se entregaron el mismo día ({L(S_UDORA_REYES27, 'Radio Líder')}). La gente compra tarde y lo quiere ya.</p>
+
+<h2>Cuándo empiezan y qué dice la norma</h2>
+<p>Desde 2012 cada comercio decide cuándo arrancan sus rebajas y cuánto duran. Las grandes cadenas no han dado aún fechas oficiales, pero lo habitual es que abran en web y app la tarde del 6 de enero y en tienda el día 7, con accesos anticipados para clientes registrados ({L(S_MERCA2_REB27, 'Merca2')}). Tú puedes empezar cuando te convenga.</p>
+<p>Lo que sí está regulado es cómo se anuncia un descuento. El artículo 20 de la {L(S_BOE_LOCM, 'Ley de Ordenación del Comercio Minorista')}, tras su reforma de 2021, obliga a tomar como precio anterior el más bajo que haya tenido ese producto en los 30 días previos. Vale igual para la tienda física y para la online ({L(S_DEMOCRATA_30D, 'Demócrata')}). En la práctica:</p>
+<ol class="facts">
+<li><strong>Calcula el porcentaje bien.</strong> Si una chaqueta costaba 60 €, la tuviste a 50 € en diciembre y ahora la pones a 45 €, la rebaja que puedes anunciar es del 10 %.</li>
+<li><strong>Muestra los dos precios</strong> en la etiqueta y en la ficha de la web: el anterior y el rebajado ({L(S_CEC_REBAJAS, 'Centro Europeo del Consumidor')}).</li>
+<li><strong>Mantén la calidad y la garantía.</strong> No se pueden vender como rebajados artículos con defectos, y la garantía legal sigue siendo de tres años.</li>
+<li><strong>Informa de los gastos de envío</strong> y de cualquier coste extra antes de que el cliente pague.</li>
+<li><strong>Deja clara tu política de cambios.</strong> En tienda física no estás obligado a devolver el dinero si el producto está bien, pero debes avisar de tus condiciones. En la venta online el cliente tiene 14 días para desistir.</li>
+</ol>
+
+<h2>Cómo preparar tu comercio, en la calle y en internet</h2>
+<p>No hace falta montar una gran campaña. Con unas pocas tareas bien hechas se nota:</p>
+<ul>
+<li><strong>Ficha de Google al día.</strong> Revisa el horario del 5, 6 y 7 de enero y añade una publicación anunciando cuándo empiezas. Mucha gente busca la tienda en el móvil antes de salir de casa.</li>
+<li><strong>Una página de rebajas en tu web</strong> con los productos estrella, precios claros y un botón de WhatsApp o de reserva para recoger en tienda.</li>
+<li><strong>Avisa primero a tus clientes.</strong> Un mensaje a tu lista o a tus seguidores con acceso un día antes funciona, y es justo lo que hacen las grandes cadenas.</li>
+<li><strong>Entrega rápida o recogida en tienda.</strong> Si el cliente puede llevárselo hoy, tienes ventaja frente a muchos envíos por internet.</li>
+<li><strong>Anuncios cortos y locales.</strong> Una campaña pequeña en Google o en Instagram limitada a unos kilómetros alrededor de tu tienda, activa solo los primeros días.</li>
+<li><strong>Repasa los precios de diciembre</strong> antes de poner etiquetas, para que el precio anterior cumpla la regla de los 30 días.</li>
+</ul>
+<p>Si quieres que tus anuncios lleguen a la gente de tu zona justo cuando empiezan las rebajas, mira nuestro servicio de <a href="publicidad-online.html">publicidad en Google y Meta</a>.</p>
+''',
+  faq=[('¿Cuál es el precio anterior que debo poner en las rebajas?', 'El precio más bajo que haya tenido ese mismo producto en los 30 días anteriores a la rebaja, según el artículo 20 de la Ley de Ordenación del Comercio Minorista. Se aplica tanto en tienda física como en la tienda online.'),
+       ('¿Cuándo puedo empezar las rebajas de enero de 2027 en mi tienda?', 'Cuando quieras. Desde 2012 cada comercio elige la fecha de inicio y la duración. Las grandes cadenas suelen empezar la tarde del 6 de enero en su web y el día 7 en tienda.')]),
 ]
